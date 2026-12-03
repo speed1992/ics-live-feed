@@ -2,94 +2,22 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:Host: Short Film Tour\n\nShorts In Spotlight\, powered by Short Film Tour\, returns for its fifth edition\, an intimate cinematic evening at NIV Art Centre. This curated showcase brings together a compelling mix of stories exp.. more\n\nMore info / Tickets: https://fillum.in/p/492
+DESCRIPTION:Host: Kriti Film Club\n\n\n\nMore info / Tickets: https://fillum.in/screening/6716
 DURATION:PT2H
-LOCATION:Niv Art Centre\, Neb Sarai
+LOCATION:Museo Camera\, DLF Phase IV
 DTSTART:20261212T113000Z
-SUMMARY:SHORTS IN SPOTLIGHT - Vol 5
-UID:e4bb5945-594b-4a1a-8159-c134290bfee4@e4bb.org
-URL:https://fillum.in/p/492
+SUMMARY:My Radio My Life (2023)
+UID:e69d6471-054d-4bc6-b118-225deace988c@e69d.org
+URL:https://fillum.in/screening/6716
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Host: American Center New Delhi\n\n\n\nMore info / Tickets: https://fillum.in/screening/6659
-DURATION:PT2H
-LOCATION:American Center\, Kasturba Gandhi Marg
-DTSTART:20261204T083000Z
-SUMMARY:Fantasia (1940)
-UID:6a3d4aec-b82c-4a03-ab5c-902d61b9061a@6a3d.org
-URL:https://fillum.in/screening/6659
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: EUFF - European Union Film Festival\n\n\n\nMore info / Tickets: https://fillum.in/screening/6613
-DURATION:PT2H
-LOCATION:IIC Annexe - Lecture Room 1
-DTSTART:20261202T130000Z
-SUMMARY:Cesta do nemožna (2019)
-UID:6a9f98df-c9d0-4038-a367-089952a90e1c@6a9f.org
-URL:https://fillum.in/screening/6613
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: Camera Commune\n\nFree entry.\n\nIn a two part series\, we intend to discuss the political history of Myanmar and events which led to the Rohingya Genocide.\n\nThere will be a 20 minute introduction on the Colonial p.. more\n\nMore info / Tickets: https://fillum.in/screening/6689
-DURATION:PT2H
-LOCATION:Mool\, South Ex\, Delhi
-DTSTART:20261205T113000Z
-SUMMARY:Burma VJ: Reporting from a Closed Country (2008)
-UID:415228aa-1111-4831-a896-408bb540fa19@4152.org
-URL:https://fillum.in/screening/6689
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: EUFF - European Union Film Festival\n\n\n\nMore info / Tickets: https://fillum.in/screening/6629
-DURATION:PT2H
-LOCATION:Triveni Kala Sangam
-DTSTART:20261203T133000Z
-SUMMARY:The Richest Woman in the World (2025)
-UID:12e8ef6b-2d7f-43d8-9e3b-ede43fdff52f@12e8.org
-URL:https://fillum.in/screening/6629
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: Kriti Film Club\n\n7th Beyond Borders Feminist Film Festival\n\n- Dongar / Pani | (Land / Water)\n(24 mins | Marathi\, English with English subtitles | 2024 | Fiction | India)Dir. Sanjivani Kamble | Prod. Sandhya Kambl.. more\n\nMore info / Tickets: https://fillum.in/p/486
-DURATION:PT2H
-LOCATION:India Habitat Centre
-DTSTART:20261207T133000Z
-SUMMARY:OF SILENCES AND RELATIONSHIPS
-UID:33a9f2a8-a1f2-4155-8f6b-5ec2bff149f3@33a9.org
-URL:https://fillum.in/p/486
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: EUFF - European Union Film Festival\n\n\n\nMore info / Tickets: https://fillum.in/screening/6625
-DURATION:PT2H
-LOCATION:Triveni Kala Sangam
-DTSTART:20261202T103000Z
-SUMMARY:The Dance Club (2025)
-UID:ede04676-0d6d-4509-8ff7-9c6d3d3af380@ede0.org
-URL:https://fillum.in/screening/6625
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: Out of Sequence\n\nIn late-1990s Tokyo\, where the hum of fluorescent lights masks a deeper societal malaise\, Kiyoshi Kurosawa’s Cure (1997) emerges as a hypnotic descent into psychological contagion—a nihilistic t.. more\n\nMore info / Tickets: https://fillum.in/p/505
+DESCRIPTION:Host: Out of Sequence\n\nPark Chan-wook’s career was launched with the blockbuster success of his timely and taut thriller set on the tense demilitarized zone separating North and South Korea. JSA (Joint Security Area) fo.. more\n\nMore info / Tickets: https://fillum.in/p/505
 DURATION:PT2H
 LOCATION:mool\, south ex II
-DTSTART:20261206T113000Z
-SUMMARY:Cure (1997)
-UID:181f3423-024d-468d-bfd9-7f0a25534458@181f.org
+DTSTART:20261206T070000Z
+SUMMARY:Joint Security Area (2000)
+UID:e623c8cb-cee3-4acf-b9bb-e7e0d4747b65@e623.org
 URL:https://fillum.in/p/505
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: EUFF - European Union Film Festival\n\n\n\nMore info / Tickets: https://fillum.in/screening/6624
-DURATION:PT2H
-LOCATION:Liszt Institute\, Hungarian Cultural Centre
-DTSTART:20261204T130000Z
-SUMMARY:Zejtune (2026)
-UID:92473d20-18c4-41fc-b123-b2694bfcd618@9247.org
-URL:https://fillum.in/screening/6624
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: Out of Sequence\n\nBéla Tarr’s 1994 masterpiece immerses viewers in the darkest\, dankest\, grimmest and most godforsaken of worlds — a derelict Hungarian village\, its inhabitants adrift after the fall of Communism.. more\n\nMore info / Tickets: https://fillum.in/p/491
-DURATION:PT2H
-LOCATION:Mool\, South Ex II
-DTSTART:20261213T063000Z
-SUMMARY:Satantango (1994)
-UID:4fd0ca53-f922-4833-9f7b-48ffc97be00d@4fd0.org
-URL:https://fillum.in/p/491
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Host: Kriti Film Club\n\n7th Beyond Borders Feminist Film Festival\n\n- Fursat\n(7 mins | Bengali\, Hindi\, English with Eng. subs | 2025 | Docu | India)\nDir. Dr. Mihika Sengupta\nA short poetic observational film that asks .. more\n\nMore info / Tickets: https://fillum.in/p/486
@@ -97,17 +25,143 @@ DURATION:PT2H
 LOCATION:India Habitat Centre
 DTSTART:20261206T133000Z
 SUMMARY:DREAMS\, DESIRES AND DEFIANCE
-UID:43f9e8e6-f196-436e-a5c0-6a6db26ac0c0@43f9.org
+UID:bdc5e227-41f3-4211-8a90-f3d6d20b94da@bdc5.org
 URL:https://fillum.in/p/486
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Host: Kriti Film Club\n\n\n\nMore info / Tickets: https://fillum.in/p/486
+DESCRIPTION:Host: EUFF - European Union Film Festival\n\n\n\nMore info / Tickets: https://fillum.in/screening/6624
 DURATION:PT2H
-LOCATION:Alliance Française
-DTSTART:20261202T133000Z
-SUMMARY:Flowers of Acacia (2026)
-UID:1f06a3c4-adad-4ea9-b063-e20384a2329d@1f06.org
+LOCATION:Liszt Institute\, Hungarian Cultural Centre
+DTSTART:20261204T130000Z
+SUMMARY:Zejtune (2026)
+UID:5c8b798e-a04e-4d3f-ab70-47aa116ae5f5@5c8b.org
+URL:https://fillum.in/screening/6624
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: Out of Sequence\n\nTrigger Warning - Disturbing Content\n\nFirst animated in 1992 as Chika Gentou Gekiga Shoujo Tsubaki\, Maruo Suehiro's underground manga is adapted to live-action by TORICO\, whose short film\, Mikagam.. more\n\nMore info / Tickets: https://fillum.in/p/505
+DURATION:PT2H
+LOCATION:mool\, south ex II
+DTSTART:20261206T133000Z
+SUMMARY:Midori (1992)
+UID:c341e4b5-cece-4fb9-b709-333a9ce02111@c341.org
+URL:https://fillum.in/p/505
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: Kriti Film Club\n\n7th Beyond Borders Feminist Film Festival\n\n- Gods Do Not Follow\n(16:35 mins | Kullavi\, Pahari\, Hindi with English subs | 2025 | Fiction | India)\nDir. Ishan Pehal | Prod. Dhruv Bakshi\, Anmol Sidh.. more\n\nMore info / Tickets: https://fillum.in/p/486
+DURATION:PT2H
+LOCATION:India Habitat Centre
+DTSTART:20261205T133000Z
+SUMMARY:CHALLENGING BIASES / QUEER STORIES
+UID:76c1a03f-f903-45db-8581-23f01acb5126@76c1.org
 URL:https://fillum.in/p/486
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: SomeArt\n\nworld of shadows\, crime\, obsession\, and moral ambiguity.\n\nOne of the most striking examples of American film noir\, The Big Combo is a dark and atmospheric crime thriller that explores the dangerou.. more\n\nMore info / Tickets: https://fillum.in/p/510
+DURATION:PT2H
+LOCATION:iPley Music\, GK-1
+DTSTART:20261206T064000Z
+SUMMARY:The Big Combo (1955)
+UID:ae48e015-173e-4701-8834-258d043aa62c@ae48.org
+URL:https://fillum.in/p/510
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: Out of Sequence\n\nIn late-1990s Tokyo\, where the hum of fluorescent lights masks a deeper societal malaise\, Kiyoshi Kurosawa’s Cure (1997) emerges as a hypnotic descent into psychological contagion—a nihilistic t.. more\n\nMore info / Tickets: https://fillum.in/p/505
+DURATION:PT2H
+LOCATION:mool\, south ex II
+DTSTART:20261206T113000Z
+SUMMARY:Cure (1997)
+UID:c2b95f33-0ef2-4e99-93e5-f1a67d3d2281@c2b9.org
+URL:https://fillum.in/p/505
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: Anant Foundation for the Arts\n\nFree entry. Seating on first come\, first serve basis. Post-screening conversation with the filmmaker(s).\n\nMore info / Tickets: https://fillum.in/screening/6701
+DURATION:PT2H
+LOCATION:Anant Art Gallery\, Safdarjung Enclave
+DTSTART:20261205T103000Z
+SUMMARY:Chashma (2024)
+UID:e71d32a5-326c-4832-8831-b6e764a6feec@e71d.org
+URL:https://fillum.in/screening/6701
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: American Center New Delhi\n\n\n\nMore info / Tickets: https://fillum.in/screening/6659
+DURATION:PT2H
+LOCATION:American Center\, Kasturba Gandhi Marg
+DTSTART:20261204T083000Z
+SUMMARY:Fantasia (1940)
+UID:b4e58156-91e1-43cc-941a-2346069b0805@b4e5.org
+URL:https://fillum.in/screening/6659
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: 92 stories\n\nSeating on first come basis. Post screening chit chat with the cast and makers.\n\nMore info / Tickets: https://fillum.in/p/508
+DURATION:PT2H
+LOCATION:Niv Art Center Amphitheater\, IGNOU Chowk
+DTSTART:20261205T113000Z
+SUMMARY:Jamia Diaries (2026)
+UID:84dbc816-af7e-4a23-bb24-0d15004e44fc@84db.org
+URL:https://fillum.in/p/508
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: Short Film Tour\n\nShorts In Spotlight\, powered by Short Film Tour\, returns for its fifth edition\, an intimate cinematic evening at NIV Art Centre. This curated showcase brings together a compelling mix of stories exp.. more\n\nMore info / Tickets: https://fillum.in/p/492
+DURATION:PT2H
+LOCATION:Niv Art Centre\, Neb Sarai
+DTSTART:20261212T113000Z
+SUMMARY:SHORTS IN SPOTLIGHT - Vol 5
+UID:5ba20833-7b26-4fa6-a872-7c0b5fd04119@5ba2.org
+URL:https://fillum.in/p/492
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: SomeArt\n\nWhat does it truly mean to live?\n\nA profoundly moving meditation on life\, mortality\, and the search for meaning\, Ikiru is one of cinema's most enduring masterpieces. Through the journey of an ordi.. more\n\nMore info / Tickets: https://fillum.in/p/510
+DURATION:PT2H
+LOCATION:iPley Music\, GK-1
+DTSTART:20261205T064000Z
+SUMMARY:Ikiru (1952)
+UID:7d25add6-6e8e-4fa4-ab61-acff8de4c849@7d25.org
+URL:https://fillum.in/p/510
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: EUFF - European Union Film Festival\n\n\n\nMore info / Tickets: https://fillum.in/screening/6627
+DURATION:PT2H
+LOCATION:Triveni Kala Sangam
+DTSTART:20261203T043000Z
+SUMMARY:A Boat in the Garden (2025)
+UID:25d756c0-8f24-4d14-b7c3-8696739a9baf@25d7.org
+URL:https://fillum.in/screening/6627
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: Camera Commune\n\nFree entry.\n\nIn a two part series\, we intend to discuss the political history of Myanmar and events which led to the Rohingya Genocide.\n\nThere will be a 20 minute introduction on the Colonial p.. more\n\nMore info / Tickets: https://fillum.in/screening/6689
+DURATION:PT2H
+LOCATION:Mool\, South Ex
+DTSTART:20261205T113000Z
+SUMMARY:Burma VJ: Reporting from a Closed Country (2008)
+UID:7cf36407-0747-4059-a09f-25c550be1bd6@7cf3.org
+URL:https://fillum.in/screening/6689
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: Space - W.I.P Labs\n\nA fully independent festival: two features\, 31 short films and a workshop\, from 16 countries\, made in sand\, paint\, pastel\, puppets\, VR\, stop motion and 3D.\n\nDay 1 – Friday\, Dec 4\n• 7:30 PM: G.. more\n\nMore info / Tickets: https://fillum.in/p/509
+DURATION:PT2H
+LOCATION:W.I.P aDDa\, Lado Sarai
+DTSTART:20261204T140000Z
+SUMMARY:Moving Otherwise - An animation film festival
+UID:bba49359-7dbd-47df-ade4-dbb0d327c120@bba4.org
+URL:https://fillum.in/p/509
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: EUFF - European Union Film Festival\n\n\n\nMore info / Tickets: https://fillum.in/screening/6629
+DURATION:PT2H
+LOCATION:Triveni Kala Sangam
+DTSTART:20261203T133000Z
+SUMMARY:The Richest Woman in the World (2025)
+UID:46d4af3b-a719-4363-8631-65ef771be9c5@46d4.org
+URL:https://fillum.in/screening/6629
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: Alliance Française de Delhi\n\nFree entry.\n\nMore info / Tickets: https://fillum.in/screening/6717
+DURATION:PT2H
+LOCATION:M. L. Bhartia Auditorium\, Alliance Française
+DTSTART:20261203T130000Z
+SUMMARY:Winter in Sokcho (2025)
+UID:5055a78a-6c88-48dd-b13d-533c8bcc896c@5055.org
+URL:https://fillum.in/screening/6717
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Host: The World Cinema Club\n\nThe post-screening discussion will be moderated by Ekta Gulyani\, founder of The World Cinema Club.\n\nThrough the central character's experiences of unemployment\, dignity\, self-worth\, we will see w.. more\n\nMore info / Tickets: https://fillum.in/p/503
@@ -115,7 +169,7 @@ DURATION:PT2H
 LOCATION:W.I.P aDDa\, Lado Sarai
 DTSTART:20261226T103000Z
 SUMMARY:The Measure of a Man (2015)
-UID:81c23dd8-78f1-40bc-b748-b3516027c2e8@81c2.org
+UID:7c1f93b6-2951-4a78-b80d-48d126f91dde@7c1f.org
 URL:https://fillum.in/p/503
 END:VEVENT
 BEGIN:VEVENT
@@ -124,98 +178,53 @@ DURATION:PT2H
 LOCATION:Triveni Kala Sangam
 DTSTART:20261203T103000Z
 SUMMARY:No Ghosts on Good Street (2026)
-UID:41dabee1-5904-4a13-9388-3bb054def8b2@41da.org
+UID:917d66b6-42f4-41f8-b176-b5fbc49a7b87@917d.org
 URL:https://fillum.in/screening/6628
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Host: EUFF - European Union Film Festival\n\n\n\nMore info / Tickets: https://fillum.in/screening/6623
+DESCRIPTION:Host: Kriti Film Club\n\n7th Beyond Borders Feminist Film Festival\n\n- Dongar / Pani | (Land / Water)\n(24 mins | Marathi\, English with English subtitles | 2024 | Fiction | India)Dir. Sanjivani Kamble | Prod. Sandhya Kambl.. more\n\nMore info / Tickets: https://fillum.in/p/486
 DURATION:PT2H
-LOCATION:Liszt Institute\, Hungarian Cultural Centre
-DTSTART:20261203T130000Z
-SUMMARY:Mommy Blue (2026)
-UID:f4843e60-0124-4f8f-b44d-48d5c13cd92e@f484.org
-URL:https://fillum.in/screening/6623
+LOCATION:India Habitat Centre
+DTSTART:20261207T133000Z
+SUMMARY:OF SILENCES AND RELATIONSHIPS
+UID:f26261c4-09a7-44aa-9324-240d152b9951@f262.org
+URL:https://fillum.in/p/486
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Host: Anant Foundation for the Arts\n\nFree entry. Seating on first come\, first serve basis. Post-screening conversation with the filmmaker(s).\n\nMore info / Tickets: https://fillum.in/screening/6700
 DURATION:PT2H
-LOCATION:Anant Art Gallery\, B-5/3\, Safdarjung Enclave\, New Delhi
+LOCATION:Anant Art Gallery\, Safdarjung Enclave
 DTSTART:20261205T103000Z
 SUMMARY:Termite (2026)
-UID:bc40393a-90d2-40a7-990a-bfb71eb5f464@bc40.org
+UID:ed974821-95ef-4c0a-b9ef-247280efa846@ed97.org
 URL:https://fillum.in/screening/6700
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Host: Out of Sequence\n\nPark Chan-wook’s career was launched with the blockbuster success of his timely and taut thriller set on the tense demilitarized zone separating North and South Korea. JSA (Joint Security Area) fo.. more\n\nMore info / Tickets: https://fillum.in/p/505
+DESCRIPTION:Host: Out of Sequence\n\nBéla Tarr’s 1994 masterpiece immerses viewers in the darkest\, dankest\, grimmest and most godforsaken of worlds — a derelict Hungarian village\, its inhabitants adrift after the fall of Communism.. more\n\nMore info / Tickets: https://fillum.in/p/491
 DURATION:PT2H
-LOCATION:mool\, south ex II
-DTSTART:20261206T070000Z
-SUMMARY:Joint Security Area (2000)
-UID:b683153b-63d9-4745-af0a-5860fc550d5c@b683.org
-URL:https://fillum.in/p/505
+LOCATION:Mool\, South Ex II
+DTSTART:20261213T063000Z
+SUMMARY:Satantango (1994)
+UID:a2714ea4-4912-47d7-89ee-d87ef45d5024@a271.org
+URL:https://fillum.in/p/491
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Host: EUFF - European Union Film Festival\n\n\n\nMore info / Tickets: https://fillum.in/screening/6620
+DESCRIPTION:Host: SomeArt\n\nSometimes\, the deepest emotions are found in the quietest moments.\n\nA timeless masterpiece about family\, generational differences\, love\, and the quiet passage of time\, Tokyo Story is one of world .. more\n\nMore info / Tickets: https://fillum.in/p/510
 DURATION:PT2H
-LOCATION:Instituto Cervantes
-DTSTART:20261202T103000Z
-SUMMARY:Nasty (2024)
-UID:dfbf9f7a-2f07-4282-9504-f85986ee5ff4@dfbf.org
-URL:https://fillum.in/screening/6620
+LOCATION:iPley Music\, GK-1
+DTSTART:20261206T103000Z
+SUMMARY:Tokyo Story (1953)
+UID:9a7d30c9-bc3c-4f99-ab9b-ddfef3576304@9a7d.org
+URL:https://fillum.in/p/510
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Host: Out of Sequence\n\nTrigger Warning - Disturbing Content\n\nFirst animated in 1992 as Chika Gentou Gekiga Shoujo Tsubaki\, Maruo Suehiro's underground manga is adapted to live-action by TORICO\, whose short film\, Mikagam.. more\n\nMore info / Tickets: https://fillum.in/p/505
+DESCRIPTION:Host: SomeArt\n\nWhen the world around you changes\, can you hold on to the past?\n\nA hauntingly beautiful portrait of pride\, decadence\, and the fading glory of a bygone aristocracy\, Jalsaghar (The Music Room) is on.. more\n\nMore info / Tickets: https://fillum.in/p/510
 DURATION:PT2H
-LOCATION:mool\, south ex II
-DTSTART:20261206T133000Z
-SUMMARY:Midori (1992)
-UID:6ad1262f-e77a-4450-9dc2-9fa10e182360@6ad1.org
-URL:https://fillum.in/p/505
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: EUFF - European Union Film Festival\n\n\n\nMore info / Tickets: https://fillum.in/screening/6627
-DURATION:PT2H
-LOCATION:Triveni Kala Sangam
-DTSTART:20261203T043000Z
-SUMMARY:A Boat in the Garden (2025)
-UID:d90bb9c3-141b-4188-bcdc-68001edba425@d90b.org
-URL:https://fillum.in/screening/6627
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: Anant Foundation for the Arts\n\nFree entry. Seating on first come\, first serve basis. Post-screening conversation with the filmmaker(s).\n\nMore info / Tickets: https://fillum.in/screening/6701
-DURATION:PT2H
-LOCATION:Anant Art Gallery\, B-5/3\, Safdarjung Enclave\, New Delhi
+LOCATION:iPley Music\, GK-1
 DTSTART:20261205T103000Z
-SUMMARY:Chashma (2024)
-UID:e074d1cc-3ac2-40b1-a837-c1e5bf5b128d@e074.org
-URL:https://fillum.in/screening/6701
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: Kriti Film Club\n\n7th Beyond Borders Feminist Film Festival\n\n- WE\, the Puffcorns of India\n(19 mins | Marathi with English subs | 2024 | Fiction | India)\nDir. Aditya Mungde | Prod. Sunita Mungde\nOn their journey.. more\n\nMore info / Tickets: https://fillum.in/p/486
-DURATION:PT2H
-LOCATION:Alliance Française
-DTSTART:20261202T123000Z
-SUMMARY:Education\, Nurturance\, Freedom
-UID:4b2628f2-db83-4271-9554-f451ef86a813@4b26.org
-URL:https://fillum.in/p/486
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: EUFF - European Union Film Festival\n\n\n\nMore info / Tickets: https://fillum.in/screening/6626
-DURATION:PT2H
-LOCATION:Triveni Kala Sangam
-DTSTART:20261202T130000Z
-SUMMARY:Stormskerry Maja (2024)
-UID:e03b9145-e6c2-477f-8df2-181ea9cc382b@e03b.org
-URL:https://fillum.in/screening/6626
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: Kriti Film Club\n\n7th Beyond Borders Feminist Film Festival\n\n- Gods Do Not Follow\n(16:35 mins | Kullavi\, Pahari\, Hindi with English subs | 2025 | Fiction | India)\nDir. Ishan Pehal | Prod. Dhruv Bakshi\, Anmol Sidh.. more\n\nMore info / Tickets: https://fillum.in/p/486
-DURATION:PT2H
-LOCATION:India Habitat Centre
-DTSTART:20261205T133000Z
-SUMMARY:CHALLENGING BIASES / QUEER STORIES
-UID:9c17cfeb-acbf-47b0-8bff-adf26f03aedf@9c17.org
-URL:https://fillum.in/p/486
+SUMMARY:Jalsaghar (1958)
+UID:4e029abe-f7e5-49be-9427-4db80ec95a34@4e02.org
+URL:https://fillum.in/p/510
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Host: Out of Sequence\n\nA young woman is deeply troubled by the notion that she brings death to people\, falsely blaming herself for the passing of her beloved grandmother and the unexplained suicide of her first husband. A.. more\n\nMore info / Tickets: https://fillum.in/p/505
@@ -223,16 +232,16 @@ DURATION:PT2H
 LOCATION:mool\, south ex II
 DTSTART:20261206T093000Z
 SUMMARY:Maborosi (1995)
-UID:2da4506e-aeed-419f-b716-f7928c4ef9dd@2da4.org
+UID:b5c4fa29-d8cc-4335-b113-dddd967cc630@b5c4.org
 URL:https://fillum.in/p/505
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Host: 92 stories\n\nSeating on first come basis. Post screening chit chat with the cast and makers.\n\nMore info / Tickets: https://fillum.in/p/508
+DESCRIPTION:Host: EUFF - European Union Film Festival\n\n\n\nMore info / Tickets: https://fillum.in/screening/6623
 DURATION:PT2H
-LOCATION:Niv Art Center Amphitheater\, IGNOU Chowk
-DTSTART:20261205T113000Z
-SUMMARY:Jamia Diaries (2026)
-UID:e2ad4843-de0b-4da8-bb1a-bb6ee579d4ad@e2ad.org
-URL:https://fillum.in/p/508
+LOCATION:Liszt Institute\, Hungarian Cultural Centre
+DTSTART:20261203T130000Z
+SUMMARY:Mommy Blue (2026)
+UID:bd6ecc23-4bfb-42e9-8856-9c78f8dd0546@bd6e.org
+URL:https://fillum.in/screening/6623
 END:VEVENT
 END:VCALENDAR
