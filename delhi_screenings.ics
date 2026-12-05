@@ -7,133 +7,25 @@ DURATION:PT2H
 LOCATION:Niv Art Centre\, Neb Sarai
 DTSTART:20261212T113000Z
 SUMMARY:SHORTS IN SPOTLIGHT - Vol 5
-UID:d7eb242f-8f59-4aaf-bc16-2fe6a857561b@d7eb.org
+UID:46e9e754-58d7-424b-9625-0760997409e3@46e9.org
 URL:https://fillum.in/p/492
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Host: \n\nAustralian Film Showcase. Free entry on first come first served basis.\n\nMore info / Tickets: https://fillum.in/screening/6737
+DESCRIPTION:Host: Out of Sequence\n\nBéla Tarr’s 1994 masterpiece immerses viewers in the darkest\, dankest\, grimmest and most godforsaken of worlds — a derelict Hungarian village\, its inhabitants adrift after the fall of Communism.. more\n\nMore info / Tickets: https://fillum.in/p/491
 DURATION:PT2H
-LOCATION:PVR Icon\, DLF Promenade\, Vasant Kunj
-DTSTART:20261210T093000Z
-SUMMARY:The Sapphires (2012)
-UID:ecd0481f-5af7-4569-a2b5-6071ef5e9801@ecd0.org
-URL:https://fillum.in/screening/6737
+LOCATION:Mool\, South Ex II
+DTSTART:20261213T063000Z
+SUMMARY:Satantango (1994)
+UID:452365a8-390f-474b-ab0c-f0f0032afab1@4523.org
+URL:https://fillum.in/p/491
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Host: The World Cinema Club\n\nThe post-screening discussion will be moderated by Ekta Gulyani\, founder of The World Cinema Club.\n\nThrough the central character's experiences of unemployment\, dignity\, self-worth\, we will see w.. more\n\nMore info / Tickets: https://fillum.in/p/503
-DURATION:PT2H
-LOCATION:W.I.P aDDa\, Lado Sarai
-DTSTART:20261226T103000Z
-SUMMARY:The Measure of a Man (2015)
-UID:349a56ea-cae0-4786-8ccf-3589a3b5558f@349a.org
-URL:https://fillum.in/p/503
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: \n\nAustralian Film Showcase. Free entry on first come first served basis.\n\nMore info / Tickets: https://fillum.in/screening/6738
-DURATION:PT2H
-LOCATION:PVR Icon\, DLF Promenade\, Vasant Kunj
-DTSTART:20261210T123000Z
-SUMMARY:The Dish (2000)
-UID:7cca0658-489e-43bc-b606-fbf8ec1c6626@7cca.org
-URL:https://fillum.in/screening/6738
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: SomeArt\n\nworld of shadows\, crime\, obsession\, and moral ambiguity.\n\nOne of the most striking examples of American film noir\, The Big Combo is a dark and atmospheric crime thriller that explores the dangerou.. more\n\nMore info / Tickets: https://fillum.in/p/510
-DURATION:PT2H
-LOCATION:iPley Music\, GK-1
-DTSTART:20261206T064000Z
-SUMMARY:The Big Combo (1955)
-UID:2cfca49a-222f-4f08-933e-1c6d6db2f298@2cfc.org
-URL:https://fillum.in/p/510
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: Anant Foundation for the Arts\n\nFree entry. Seating on first come\, first serve basis. Post-screening conversation with the filmmaker(s).\n\nMore info / Tickets: https://fillum.in/screening/6701
-DURATION:PT2H
-LOCATION:Anant Art Gallery\, Safdarjung Enclave
-DTSTART:20261205T103000Z
-SUMMARY:Chashma (2024)
-UID:30da3864-fb8c-49fe-bedc-5b7d42e1c03e@30da.org
-URL:https://fillum.in/screening/6701
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: 92 stories\n\nSeating on first come basis. Post screening chit chat with the cast and makers.\n\nMore info / Tickets: https://fillum.in/p/508
-DURATION:PT2H
-LOCATION:Niv Art Center Amphitheater\, IGNOU Chowk
-DTSTART:20261205T113000Z
-SUMMARY:Jamia Diaries (2026)
-UID:fc1ae234-d740-4bb9-9276-73f97c045f5f@fc1a.org
-URL:https://fillum.in/p/508
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: SomeArt\n\nSometimes\, the deepest emotions are found in the quietest moments.\n\nA timeless masterpiece about family\, generational differences\, love\, and the quiet passage of time\, Tokyo Story is one of world .. more\n\nMore info / Tickets: https://fillum.in/p/510
-DURATION:PT2H
-LOCATION:iPley Music\, GK-1
-DTSTART:20261206T103000Z
-SUMMARY:Tokyo Story (1953)
-UID:62e5c7ae-2c0d-4668-8e03-5d432b790243@62e5.org
-URL:https://fillum.in/p/510
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: \n\nAustralian Film Showcase. Free entry on first come first served basis.\n\nMore info / Tickets: https://fillum.in/screening/6740
-DURATION:PT2H
-LOCATION:PVR Icon\, DLF Promenade\, Vasant Kunj
-DTSTART:20261211T123000Z
-SUMMARY:My Melbourne (2024)
-UID:49b8637b-313b-4e36-a2f3-ff5abca9bb5f@49b8.org
-URL:https://fillum.in/screening/6740
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: Express Screen Film Club\n\nPost-screening discussion with film critic Shubhra Gupta.\n\nMore info / Tickets: https://fillum.in/screening/6734
-DURATION:PT2H
-LOCATION:Little Theatre\, NCPA
-DTSTART:20261208T123000Z
-SUMMARY:Toh\, Ti Ani Fuji (2026)
-UID:13375e3c-4e41-45bc-bd4f-5d34330ca50c@1337.org
-URL:https://fillum.in/screening/6734
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: Habitat World\n\nFree entry.\n\nMore info / Tickets: https://fillum.in/screening/6735
-DURATION:PT2H
-LOCATION:Stein Auditorium\, India Habitat Centre
-DTSTART:20261211T133000Z
-SUMMARY:Mahal (1949)
-UID:cdd5c8de-427a-4b22-a867-a83ff58cfe8f@cdd5.org
-URL:https://fillum.in/screening/6735
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: SomeArt\n\nWhat does it truly mean to live?\n\nA profoundly moving meditation on life\, mortality\, and the search for meaning\, Ikiru is one of cinema's most enduring masterpieces. Through the journey of an ordi.. more\n\nMore info / Tickets: https://fillum.in/p/510
-DURATION:PT2H
-LOCATION:iPley Music\, GK-1
-DTSTART:20261205T064000Z
-SUMMARY:Ikiru (1952)
-UID:f36336f1-6181-4eed-8a14-e664051d064c@f363.org
-URL:https://fillum.in/p/510
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: Anant Foundation for the Arts\n\nFree entry. Seating on first come\, first serve basis. Post-screening conversation with the filmmaker(s).\n\nMore info / Tickets: https://fillum.in/screening/6700
-DURATION:PT2H
-LOCATION:Anant Art Gallery\, Safdarjung Enclave
-DTSTART:20261205T103000Z
-SUMMARY:Termite (2026)
-UID:8b5a205b-8bee-4b44-9683-3c9c89d1c229@8b5a.org
-URL:https://fillum.in/screening/6700
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: Camera Commune\n\nFree entry.\n\nIn a two part series\, we intend to discuss the political history of Myanmar and events which led to the Rohingya Genocide.\n\nThere will be a 20 minute introduction on the Colonial p.. more\n\nMore info / Tickets: https://fillum.in/screening/6689
-DURATION:PT2H
-LOCATION:Mool\, South Ex
-DTSTART:20261205T113000Z
-SUMMARY:Burma VJ: Reporting from a Closed Country (2008)
-UID:8f697af9-d993-4463-b81b-b8369cafd78e@8f69.org
-URL:https://fillum.in/screening/6689
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: Out of Sequence\n\nTrigger Warning - Disturbing Content\n\nFirst animated in 1992 as Chika Gentou Gekiga Shoujo Tsubaki\, Maruo Suehiro's underground manga is adapted to live-action by TORICO\, whose short film\, Mikagam.. more\n\nMore info / Tickets: https://fillum.in/p/505
+DESCRIPTION:Host: Out of Sequence\n\nA young woman is deeply troubled by the notion that she brings death to people\, falsely blaming herself for the passing of her beloved grandmother and the unexplained suicide of her first husband. A.. more\n\nMore info / Tickets: https://fillum.in/p/505
 DURATION:PT2H
 LOCATION:mool\, south ex II
-DTSTART:20261206T133000Z
-SUMMARY:Midori (1992)
-UID:fb8f02a3-39cc-4ca3-bbec-88281d4daabd@fb8f.org
+DTSTART:20261206T093000Z
+SUMMARY:Maborosi (1995)
+UID:ae9f197a-8929-43c0-8e8b-fabbf7b938cc@ae9f.org
 URL:https://fillum.in/p/505
 END:VEVENT
 BEGIN:VEVENT
@@ -142,80 +34,17 @@ DURATION:PT2H
 LOCATION:267 - 3rd floor\, Pocket B\, Sukhdev Vihar
 DTSTART:20261206T083000Z
 SUMMARY:Z (1969)
-UID:6b5ea9a5-15df-4f8f-b95c-8d0d4a695e5e@6b5e.org
+UID:5804238f-5347-4030-9af6-8daa97b24c7a@5804.org
 URL:https://fillum.in/screening/6733
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Host: Kriti Film Club\n\n7th Beyond Borders Feminist Film Festival\n\n- Gods Do Not Follow\n(16:35 mins | Kullavi\, Pahari\, Hindi with English subs | 2025 | Fiction | India)\nDir. Ishan Pehal | Prod. Dhruv Bakshi\, Anmol Sidh.. more\n\nMore info / Tickets: https://fillum.in/p/486
+DESCRIPTION:Host: \n\nAustralian Film Showcase. Free entry on first come first served basis.\n\nMore info / Tickets: https://fillum.in/screening/6737
 DURATION:PT2H
-LOCATION:India Habitat Centre
-DTSTART:20261205T133000Z
-SUMMARY:CHALLENGING BIASES / QUEER STORIES
-UID:713ff47a-d613-4c80-b7f5-35fa0ce463e0@713f.org
-URL:https://fillum.in/p/486
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: Out of Sequence\n\nBéla Tarr’s 1994 masterpiece immerses viewers in the darkest\, dankest\, grimmest and most godforsaken of worlds — a derelict Hungarian village\, its inhabitants adrift after the fall of Communism.. more\n\nMore info / Tickets: https://fillum.in/p/491
-DURATION:PT2H
-LOCATION:Mool\, South Ex II
-DTSTART:20261213T063000Z
-SUMMARY:Satantango (1994)
-UID:b76721ee-ec0e-48d9-b2eb-4297941b25cf@b767.org
-URL:https://fillum.in/p/491
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: SomeArt\n\nWhen the world around you changes\, can you hold on to the past?\n\nA hauntingly beautiful portrait of pride\, decadence\, and the fading glory of a bygone aristocracy\, Jalsaghar (The Music Room) is on.. more\n\nMore info / Tickets: https://fillum.in/p/510
-DURATION:PT2H
-LOCATION:iPley Music\, GK-1
-DTSTART:20261205T103000Z
-SUMMARY:Jalsaghar (1958)
-UID:267f0f0a-1d21-4ff2-8fee-8fb11f511117@267f.org
-URL:https://fillum.in/p/510
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: Out of Sequence\n\nA young woman is deeply troubled by the notion that she brings death to people\, falsely blaming herself for the passing of her beloved grandmother and the unexplained suicide of her first husband. A.. more\n\nMore info / Tickets: https://fillum.in/p/505
-DURATION:PT2H
-LOCATION:mool\, south ex II
-DTSTART:20261206T093000Z
-SUMMARY:Maborosi (1995)
-UID:9cff8b30-68d1-4f3c-b103-ccefff4998f1@9cff.org
-URL:https://fillum.in/p/505
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: Out of Sequence\n\nPark Chan-wook’s career was launched with the blockbuster success of his timely and taut thriller set on the tense demilitarized zone separating North and South Korea. JSA (Joint Security Area) fo.. more\n\nMore info / Tickets: https://fillum.in/p/505
-DURATION:PT2H
-LOCATION:mool\, south ex II
-DTSTART:20261206T070000Z
-SUMMARY:Joint Security Area (2000)
-UID:eab0730d-b84b-43d3-9edf-27dacd060f48@eab0.org
-URL:https://fillum.in/p/505
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: Kriti Film Club\n\n\n\nMore info / Tickets: https://fillum.in/screening/6716
-DURATION:PT2H
-LOCATION:Museo Camera\, DLF Phase IV
-DTSTART:20261212T113000Z
-SUMMARY:My Radio My Life (2023)
-UID:edeca55f-c108-47ad-aa32-e1cd7763596d@edec.org
-URL:https://fillum.in/screening/6716
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: Kriti Film Club\n\n7th Beyond Borders Feminist Film Festival\n\n- Fursat\n(7 mins | Bengali\, Hindi\, English with Eng. subs | 2025 | Docu | India)\nDir. Dr. Mihika Sengupta\nA short poetic observational film that asks .. more\n\nMore info / Tickets: https://fillum.in/p/486
-DURATION:PT2H
-LOCATION:India Habitat Centre
-DTSTART:20261206T133000Z
-SUMMARY:DREAMS\, DESIRES AND DEFIANCE
-UID:0d58ca5b-c603-4c31-80b4-860c6a4ee525@0d58.org
-URL:https://fillum.in/p/486
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: Out of Sequence\n\nIn late-1990s Tokyo\, where the hum of fluorescent lights masks a deeper societal malaise\, Kiyoshi Kurosawa’s Cure (1997) emerges as a hypnotic descent into psychological contagion—a nihilistic t.. more\n\nMore info / Tickets: https://fillum.in/p/505
-DURATION:PT2H
-LOCATION:mool\, south ex II
-DTSTART:20261206T113000Z
-SUMMARY:Cure (1997)
-UID:95598ac7-882c-4fb6-8839-51d934d88b19@9559.org
-URL:https://fillum.in/p/505
+LOCATION:PVR Icon\, DLF Promenade\, Vasant Kunj
+DTSTART:20261210T093000Z
+SUMMARY:The Sapphires (2012)
+UID:19e17b12-1cfa-4af6-ac85-437d7167bec2@19e1.org
+URL:https://fillum.in/screening/6737
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Host: Kriti Film Club\n\n7th Beyond Borders Feminist Film Festival\n\n- Dongar / Pani | (Land / Water)\n(24 mins | Marathi\, English with English subtitles | 2024 | Fiction | India)Dir. Sanjivani Kamble | Prod. Sandhya Kambl.. more\n\nMore info / Tickets: https://fillum.in/p/486
@@ -223,17 +52,35 @@ DURATION:PT2H
 LOCATION:India Habitat Centre
 DTSTART:20261207T133000Z
 SUMMARY:OF SILENCES AND RELATIONSHIPS
-UID:94cfae19-58e8-4341-b954-9fc5d490075c@94cf.org
+UID:7a135437-2514-4fc9-b5df-dc3121e15680@7a13.org
 URL:https://fillum.in/p/486
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Host: \n\nAustralian Film Showcase. Free entry on first come first served basis.\n\nMore info / Tickets: https://fillum.in/screening/6739
+DESCRIPTION:Host: The World Cinema Club\n\nThe post-screening discussion will be moderated by Ekta Gulyani\, founder of The World Cinema Club.\n\nThrough the central character's experiences of unemployment\, dignity\, self-worth\, we will see w.. more\n\nMore info / Tickets: https://fillum.in/p/503
 DURATION:PT2H
-LOCATION:PVR Icon\, DLF Promenade\, Vasant Kunj
-DTSTART:20261211T093000Z
-SUMMARY:Memoir of a Snail (2024)
-UID:abb01441-2882-47ad-8a72-b77991e8298c@abb0.org
-URL:https://fillum.in/screening/6739
+LOCATION:W.I.P aDDa\, Lado Sarai
+DTSTART:20261226T103000Z
+SUMMARY:The Measure of a Man (2015)
+UID:dd270b21-c399-4e74-82a3-0383041dd193@dd27.org
+URL:https://fillum.in/p/503
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: Kriti Film Club\n\n\n\nMore info / Tickets: https://fillum.in/screening/6716
+DURATION:PT2H
+LOCATION:Museo Camera\, DLF Phase IV
+DTSTART:20261212T113000Z
+SUMMARY:My Radio My Life (2023)
+UID:7fb22f1a-af45-4c0e-9700-f4240c605408@7fb2.org
+URL:https://fillum.in/screening/6716
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: Out of Sequence\n\nTrigger Warning - Disturbing Content\n\nFirst animated in 1992 as Chika Gentou Gekiga Shoujo Tsubaki\, Maruo Suehiro's underground manga is adapted to live-action by TORICO\, whose short film\, Mikagam.. more\n\nMore info / Tickets: https://fillum.in/p/505
+DURATION:PT2H
+LOCATION:mool\, south ex II
+DTSTART:20261206T133000Z
+SUMMARY:Midori (1992)
+UID:e9449907-788e-4ae4-8c7a-37239a0f6978@e944.org
+URL:https://fillum.in/p/505
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Host: \n\nAustralian Film Showcase. Free entry on first come first served basis.\n\nMore info / Tickets: https://fillum.in/screening/6736
@@ -241,7 +88,97 @@ DURATION:PT2H
 LOCATION:PVR Icon\, DLF Promenade\, Vasant Kunj
 DTSTART:20261209T123000Z
 SUMMARY:Strictly Ballroom (1992)
-UID:8a483577-fbfb-41c9-a48a-ac4d3aed23a6@8a48.org
+UID:4d3ad1c8-ac74-458a-a0d6-306f778b338a@4d3a.org
 URL:https://fillum.in/screening/6736
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: Kriti Film Club\n\n7th Beyond Borders Feminist Film Festival\n\n- Fursat\n(7 mins | Bengali\, Hindi\, English with Eng. subs | 2025 | Docu | India)\nDir. Dr. Mihika Sengupta\nA short poetic observational film that asks .. more\n\nMore info / Tickets: https://fillum.in/p/486
+DURATION:PT2H
+LOCATION:India Habitat Centre
+DTSTART:20261206T133000Z
+SUMMARY:DREAMS\, DESIRES AND DEFIANCE
+UID:b2862f3f-6d74-45c1-8ead-eca621567a4e@b286.org
+URL:https://fillum.in/p/486
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: Habitat World\n\nFree entry.\n\nMore info / Tickets: https://fillum.in/screening/6735
+DURATION:PT2H
+LOCATION:Stein Auditorium\, India Habitat Centre
+DTSTART:20261211T133000Z
+SUMMARY:Mahal (1949)
+UID:28bff90b-c12f-460e-9896-03e243415fdf@28bf.org
+URL:https://fillum.in/screening/6735
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: SomeArt\n\nworld of shadows\, crime\, obsession\, and moral ambiguity.\n\nOne of the most striking examples of American film noir\, The Big Combo is a dark and atmospheric crime thriller that explores the dangerou.. more\n\nMore info / Tickets: https://fillum.in/p/510
+DURATION:PT2H
+LOCATION:iPley Music\, GK-1
+DTSTART:20261206T064000Z
+SUMMARY:The Big Combo (1955)
+UID:f505158f-adae-4759-8428-2d334acb8fc5@f505.org
+URL:https://fillum.in/p/510
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: SomeArt\n\nSometimes\, the deepest emotions are found in the quietest moments.\n\nA timeless masterpiece about family\, generational differences\, love\, and the quiet passage of time\, Tokyo Story is one of world .. more\n\nMore info / Tickets: https://fillum.in/p/510
+DURATION:PT2H
+LOCATION:iPley Music\, GK-1
+DTSTART:20261206T103000Z
+SUMMARY:Tokyo Story (1953)
+UID:e27fc05a-23ea-424a-98bc-2b1f911d530c@e27f.org
+URL:https://fillum.in/p/510
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: Out of Sequence\n\nIn late-1990s Tokyo\, where the hum of fluorescent lights masks a deeper societal malaise\, Kiyoshi Kurosawa’s Cure (1997) emerges as a hypnotic descent into psychological contagion—a nihilistic t.. more\n\nMore info / Tickets: https://fillum.in/p/505
+DURATION:PT2H
+LOCATION:mool\, south ex II
+DTSTART:20261206T113000Z
+SUMMARY:Cure (1997)
+UID:b3252ac1-ce86-4379-b653-6629bfa415c6@b325.org
+URL:https://fillum.in/p/505
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: Express Screen Film Club\n\nPost-screening discussion with film critic Shubhra Gupta.\n\nMore info / Tickets: https://fillum.in/screening/6734
+DURATION:PT2H
+LOCATION:Little Theatre\, NCPA
+DTSTART:20261208T123000Z
+SUMMARY:Toh\, Ti Ani Fuji (2026)
+UID:c0e2a56b-1c00-41de-a2bd-ecb211f262f1@c0e2.org
+URL:https://fillum.in/screening/6734
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: \n\nAustralian Film Showcase. Free entry on first come first served basis.\n\nMore info / Tickets: https://fillum.in/screening/6738
+DURATION:PT2H
+LOCATION:PVR Icon\, DLF Promenade\, Vasant Kunj
+DTSTART:20261210T123000Z
+SUMMARY:The Dish (2000)
+UID:53986dfd-5645-4584-8582-709eff5a0e6d@5398.org
+URL:https://fillum.in/screening/6738
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: \n\nAustralian Film Showcase. Free entry on first come first served basis.\n\nMore info / Tickets: https://fillum.in/screening/6739
+DURATION:PT2H
+LOCATION:PVR Icon\, DLF Promenade\, Vasant Kunj
+DTSTART:20261211T093000Z
+SUMMARY:Memoir of a Snail (2024)
+UID:8bf4647c-30f3-443c-bf40-be94db1935e9@8bf4.org
+URL:https://fillum.in/screening/6739
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: \n\nAustralian Film Showcase. Free entry on first come first served basis.\n\nMore info / Tickets: https://fillum.in/screening/6740
+DURATION:PT2H
+LOCATION:PVR Icon\, DLF Promenade\, Vasant Kunj
+DTSTART:20261211T123000Z
+SUMMARY:My Melbourne (2024)
+UID:8d3c0fdb-7046-407c-9690-0af5907a91fe@8d3c.org
+URL:https://fillum.in/screening/6740
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: Out of Sequence\n\nPark Chan-wook’s career was launched with the blockbuster success of his timely and taut thriller set on the tense demilitarized zone separating North and South Korea. JSA (Joint Security Area) fo.. more\n\nMore info / Tickets: https://fillum.in/p/505
+DURATION:PT2H
+LOCATION:mool\, south ex II
+DTSTART:20261206T070000Z
+SUMMARY:Joint Security Area (2000)
+UID:f3f2811f-cb54-4004-a7f7-d78b0a9b1629@f3f2.org
+URL:https://fillum.in/p/505
 END:VEVENT
 END:VCALENDAR
