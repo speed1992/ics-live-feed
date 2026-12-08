@@ -2,67 +2,13 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:Host: Short Film Tour\n\nShorts In Spotlight\, powered by Short Film Tour\, returns for its fifth edition\, an intimate cinematic evening at NIV Art Centre. This curated showcase brings together a compelling mix of stories exp.. more\n\nMore info / Tickets: https://fillum.in/p/492
+DESCRIPTION:Host: The World Cinema Club\n\nThe post-screening discussion will be moderated by Ekta Gulyani\, founder of The World Cinema Club.\n\nThrough the central character's experiences of unemployment\, dignity\, self-worth\, we will see w.. more\n\nMore info / Tickets: https://fillum.in/p/503
 DURATION:PT2H
-LOCATION:Niv Art Centre\, Neb Sarai
-DTSTART:20261212T113000Z
-SUMMARY:SHORTS IN SPOTLIGHT - Vol 5
-UID:4b6c2d70-82ab-49ca-9974-70085a6d75a4@4b6c.org
-URL:https://fillum.in/p/492
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: \n\nAustralian Film Showcase. Free entry on first come first served basis.\n\nMore info / Tickets: https://fillum.in/screening/6737
-DURATION:PT2H
-LOCATION:PVR Icon\, DLF Promenade\, Vasant Kunj
-DTSTART:20261210T093000Z
-SUMMARY:The Sapphires (2012)
-UID:ae8258f3-08fa-4b9c-835b-cf2a374e0058@ae82.org
-URL:https://fillum.in/screening/6737
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: Film Heritage Foundation\n\nAs part of Werner Herzog retrospective.\n\nMore info / Tickets: https://fillum.in/screening/6807
-DURATION:PT2H
-LOCATION:India Habitat Centre
-DTSTART:20270131T133000Z
-SUMMARY:Nosferatu the Vampyre (1979)
-UID:46d15d1d-4d12-42e3-b593-fbf3fa7a9342@46d1.org
-URL:https://fillum.in/screening/6807
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: \n\nAustralian Film Showcase. Free entry on first come first served basis.\n\nMore info / Tickets: https://fillum.in/screening/6740
-DURATION:PT2H
-LOCATION:PVR Icon\, DLF Promenade\, Vasant Kunj
-DTSTART:20261211T123000Z
-SUMMARY:My Melbourne (2024)
-UID:26e55220-3b03-4791-980b-1e3072166f02@26e5.org
-URL:https://fillum.in/screening/6740
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: Habitat World\n\nFree entry.\n\nMore info / Tickets: https://fillum.in/screening/6735
-DURATION:PT2H
-LOCATION:Stein Auditorium\, India Habitat Centre
-DTSTART:20261211T133000Z
-SUMMARY:Mahal (1949)
-UID:8440f067-6a3e-49c5-ba3f-6f1ada564114@8440.org
-URL:https://fillum.in/screening/6735
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: Film Heritage Foundation\n\nAs part of Werner Herzog retrospective.\n\nMore info / Tickets: https://fillum.in/screening/6803
-DURATION:PT2H
-LOCATION:India Habitat Centre
-DTSTART:20270130T103000Z
-SUMMARY:Into the Abyss (2011)
-UID:11b63f96-cb0d-41a9-acb7-9790786f9906@11b6.org
-URL:https://fillum.in/screening/6803
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: Out of Sequence\n\nBéla Tarr’s 1994 masterpiece immerses viewers in the darkest\, dankest\, grimmest and most godforsaken of worlds — a derelict Hungarian village\, its inhabitants adrift after the fall of Communism.. more\n\nMore info / Tickets: https://fillum.in/p/491
-DURATION:PT2H
-LOCATION:Mool\, South Ex II
-DTSTART:20261213T063000Z
-SUMMARY:Satantango (1994)
-UID:551152e3-16e3-4b8f-8f10-3e56ed088b3f@5511.org
-URL:https://fillum.in/p/491
+LOCATION:W.I.P aDDa\, Lado Sarai
+DTSTART:20261226T103000Z
+SUMMARY:The Measure of a Man (2015)
+UID:7212a27a-cf9b-401b-bbf1-2330bf13c600@7212.org
+URL:https://fillum.in/p/503
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Host: Out of Sequence\n\nA singular work in film history\, Chantal Akerman’s Jeanne Dielman meticulously details\, with a sense of impending doom\, the daily routine of a middle-aged widow\, whose chores include making the be.. more\n\nMore info / Tickets: https://fillum.in/p/514
@@ -70,107 +16,17 @@ DURATION:PT2H
 LOCATION:mool\, south ex II
 DTSTART:20261219T063000Z
 SUMMARY:Jeanne Dielman\, 23\, quai du Commerce\, 1080 Bruxelles (1975)
-UID:e450c58e-1123-43c3-bdce-19de9e3875dc@e450.org
+UID:749244cd-6d77-42ae-afdc-6f3e7aa6941c@7492.org
 URL:https://fillum.in/p/514
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Host: \n\nAustralian Film Showcase. Free entry on first come first served basis.\n\nMore info / Tickets: https://fillum.in/screening/6739
+DESCRIPTION:Host: ALT EFF Film Club\n\nIn association with CEEW.\n\n· Through The Dappled Light (Puneet Raj Singh\, Nikita Sharma\, Apoorva Sharma)\n· It's Only 47°C (Tej Sisodia)\n· Before the Fire (Swara Garge\, Prakhar Dobhal)\n· C.. more\n\nMore info / Tickets: https://fillum.in/event/6811
 DURATION:PT2H
-LOCATION:PVR Icon\, DLF Promenade\, Vasant Kunj
-DTSTART:20261211T093000Z
-SUMMARY:Memoir of a Snail (2024)
-UID:aa328b78-5481-46ab-9d5f-7a7957c6134a@aa32.org
-URL:https://fillum.in/screening/6739
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: The World Cinema Club\n\nThe post-screening discussion will be moderated by Ekta Gulyani\, founder of The World Cinema Club.\n\nThrough the central character's experiences of unemployment\, dignity\, self-worth\, we will see w.. more\n\nMore info / Tickets: https://fillum.in/p/503
-DURATION:PT2H
-LOCATION:W.I.P aDDa\, Lado Sarai
-DTSTART:20261226T103000Z
-SUMMARY:The Measure of a Man (2015)
-UID:4d43011f-b51d-4458-a241-2d05b351fb57@4d43.org
-URL:https://fillum.in/p/503
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: Film Heritage Foundation\n\nRegistration requirement yet to be out. As part of Werner Herzog retrospective. Followed by Q&A.\n\nMore info / Tickets: https://fillum.in/screening/6801
-DURATION:PT2H
-LOCATION:PVR Plaza\, CP
-DTSTART:20270129T123000Z
-SUMMARY:Fitzcarraldo (1982)
-UID:b7772aa9-84c5-49f8-abba-4ce322b72557@b777.org
-URL:https://fillum.in/screening/6801
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: Film Heritage Foundation\n\nAs part of Werner Herzog retrospective.\n\nMore info / Tickets: https://fillum.in/screening/6806
-DURATION:PT2H
-LOCATION:India Habitat Centre
-DTSTART:20270131T103000Z
-SUMMARY:Ghost Elephants (2026)
-UID:ce2b57c5-5554-490f-884b-b7123e22fc1c@ce2b.org
-URL:https://fillum.in/screening/6806
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: \n\nAustralian Film Showcase. Free entry on first come first served basis.\n\nMore info / Tickets: https://fillum.in/screening/6736
-DURATION:PT2H
-LOCATION:PVR Icon\, DLF Promenade\, Vasant Kunj
-DTSTART:20261209T123000Z
-SUMMARY:Strictly Ballroom (1992)
-UID:78ae91c4-409c-4b04-a2ab-b59ba63b7009@78ae.org
-URL:https://fillum.in/screening/6736
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: Kriti Film Club\n\n\n\nMore info / Tickets: https://fillum.in/screening/6716
-DURATION:PT2H
-LOCATION:Museo Camera\, DLF Phase IV
-DTSTART:20261212T113000Z
-SUMMARY:My Radio My Life (2023)
-UID:9148c6e8-6246-4780-a4cc-f14084b4515f@9148.org
-URL:https://fillum.in/screening/6716
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: Gully Labs\n\nA drink and a Snack by Subko included\n\nMore info / Tickets: https://fillum.in/p/512
-DURATION:PT2H
-LOCATION:Gully Labs\, Panchsheel
-DTSTART:20261213T113000Z
-SUMMARY:Ustad Bantoo (2026)
-UID:b562dd38-b20d-4313-bac4-d2c2a490d94a@b562.org
-URL:https://fillum.in/p/512
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: Film Heritage Foundation\n\nAs part of Werner Herzog retrospective.\n\nMore info / Tickets: https://fillum.in/screening/6804
-DURATION:PT2H
-LOCATION:India Habitat Centre
-DTSTART:20270130T133000Z
-SUMMARY:Encounters at the End of the World (2008)
-UID:da42eb0a-1b15-44c0-8a3c-608b1292958e@da42.org
-URL:https://fillum.in/screening/6804
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: Kriti Film Club\n\n7th Beyond Borders Feminist Film Festival\n\n- Dongar / Pani | (Land / Water)\n(24 mins | Marathi\, English with English subtitles | 2024 | Fiction | India)Dir. Sanjivani Kamble | Prod. Sandhya Kambl.. more\n\nMore info / Tickets: https://fillum.in/p/486
-DURATION:PT2H
-LOCATION:India Habitat Centre
-DTSTART:20261207T133000Z
-SUMMARY:OF SILENCES AND RELATIONSHIPS
-UID:cea3ef5a-c9f4-49a3-be57-b8a2add6ee77@cea3.org
-URL:https://fillum.in/p/486
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: Film Heritage Foundation\n\nAs part of Werner Herzog retrospective.\n\nMore info / Tickets: https://fillum.in/screening/6805
-DURATION:PT2H
-LOCATION:India Habitat Centre
-DTSTART:20270131T073000Z
-SUMMARY:Grizzly Man (2005)
-UID:fcd2703f-b38a-4798-bd09-c50b8b067397@fcd2.org
-URL:https://fillum.in/screening/6805
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: Film Heritage Foundation\n\nAs part of Werner Herzog retrospective.\n\nMore info / Tickets: https://fillum.in/screening/6802
-DURATION:PT2H
-LOCATION:India Habitat Centre
-DTSTART:20270130T073000Z
-SUMMARY:Aguirre\, the Wrath of God (1972)
-UID:e7f78786-7723-4558-9edd-78b57b2ad5f3@e7f7.org
-URL:https://fillum.in/screening/6802
+LOCATION:Goethe-Institut/Max Mueller Bhavan
+DTSTART:20261210T130000Z
+SUMMARY:All Living Things Environmental Film Festival
+UID:29263524-23e4-469d-b673-17a281d3d488@2926.org
+URL:https://fillum.in/event/6811
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Host: \n\nAustralian Film Showcase. Free entry on first come first served basis.\n\nMore info / Tickets: https://fillum.in/screening/6738
@@ -178,7 +34,151 @@ DURATION:PT2H
 LOCATION:PVR Icon\, DLF Promenade\, Vasant Kunj
 DTSTART:20261210T123000Z
 SUMMARY:The Dish (2000)
-UID:6c9df24f-586a-48ec-9cec-466b0198fed7@6c9d.org
+UID:d15dbd96-f4ca-4955-804a-7b451e3ff2f8@d15d.org
 URL:https://fillum.in/screening/6738
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: \n\nAustralian Film Showcase. Free entry on first come first served basis.\n\nMore info / Tickets: https://fillum.in/screening/6739
+DURATION:PT2H
+LOCATION:PVR Icon\, DLF Promenade\, Vasant Kunj
+DTSTART:20261211T093000Z
+SUMMARY:Memoir of a Snail (2024)
+UID:1f5d3b46-f23c-4172-81af-800b4cc04954@1f5d.org
+URL:https://fillum.in/screening/6739
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: \n\nAustralian Film Showcase. Free entry on first come first served basis.\n\nMore info / Tickets: https://fillum.in/screening/6740
+DURATION:PT2H
+LOCATION:PVR Icon\, DLF Promenade\, Vasant Kunj
+DTSTART:20261211T123000Z
+SUMMARY:My Melbourne (2024)
+UID:92d8242a-f1fa-4ea1-922b-5f07602f9587@92d8.org
+URL:https://fillum.in/screening/6740
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: Film Heritage Foundation\n\nAs part of Werner Herzog retrospective.\n\nMore info / Tickets: https://fillum.in/screening/6807
+DURATION:PT2H
+LOCATION:India Habitat Centre
+DTSTART:20270131T133000Z
+SUMMARY:Nosferatu the Vampyre (1979)
+UID:14ca1f3f-0425-450b-b3de-7af5b7018823@14ca.org
+URL:https://fillum.in/screening/6807
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: \n\nAustralian Film Showcase. Free entry on first come first served basis.\n\nMore info / Tickets: https://fillum.in/screening/6737
+DURATION:PT2H
+LOCATION:PVR Icon\, DLF Promenade\, Vasant Kunj
+DTSTART:20261210T093000Z
+SUMMARY:The Sapphires (2012)
+UID:b9457a01-826d-4730-9e87-b6e5b7349f61@b945.org
+URL:https://fillum.in/screening/6737
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: Film Heritage Foundation\n\nAs part of Werner Herzog retrospective.\n\nMore info / Tickets: https://fillum.in/screening/6806
+DURATION:PT2H
+LOCATION:India Habitat Centre
+DTSTART:20270131T103000Z
+SUMMARY:Ghost Elephants (2026)
+UID:ba44ac47-a59c-4a02-8281-78bf932b61ba@ba44.org
+URL:https://fillum.in/screening/6806
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: Film Heritage Foundation\n\nAs part of Werner Herzog retrospective.\n\nMore info / Tickets: https://fillum.in/screening/6804
+DURATION:PT2H
+LOCATION:India Habitat Centre
+DTSTART:20270130T133000Z
+SUMMARY:Encounters at the End of the World (2008)
+UID:92478a59-5776-4f6e-a529-428145830d1e@9247.org
+URL:https://fillum.in/screening/6804
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: Short Film Tour\n\nShorts In Spotlight\, powered by Short Film Tour\, returns for its fifth edition\, an intimate cinematic evening at NIV Art Centre. This curated showcase brings together a compelling mix of stories exp.. more\n\nMore info / Tickets: https://fillum.in/p/492
+DURATION:PT2H
+LOCATION:Niv Art Centre\, Neb Sarai
+DTSTART:20261212T113000Z
+SUMMARY:SHORTS IN SPOTLIGHT - Vol 5
+UID:87409531-87a4-4fa4-bbab-b3f1b801f714@8740.org
+URL:https://fillum.in/p/492
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: Habitat World\n\nFree entry.\n\nMore info / Tickets: https://fillum.in/screening/6735
+DURATION:PT2H
+LOCATION:Stein Auditorium\, India Habitat Centre
+DTSTART:20261211T133000Z
+SUMMARY:Mahal (1949)
+UID:15e2d8bb-122f-4839-b234-44a61acdf2cb@15e2.org
+URL:https://fillum.in/screening/6735
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: Out of Sequence\n\nBéla Tarr’s 1994 masterpiece immerses viewers in the darkest\, dankest\, grimmest and most godforsaken of worlds — a derelict Hungarian village\, its inhabitants adrift after the fall of Communism.. more\n\nMore info / Tickets: https://fillum.in/p/491
+DURATION:PT2H
+LOCATION:Mool\, South Ex II
+DTSTART:20261213T063000Z
+SUMMARY:Satantango (1994)
+UID:c8660430-c33c-4262-8891-9c3092a3c710@c866.org
+URL:https://fillum.in/p/491
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: Film Heritage Foundation\n\nAs part of Werner Herzog retrospective.\n\nMore info / Tickets: https://fillum.in/screening/6805
+DURATION:PT2H
+LOCATION:India Habitat Centre
+DTSTART:20270131T073000Z
+SUMMARY:Grizzly Man (2005)
+UID:2be0aae0-5511-4358-8124-f15e8870103a@2be0.org
+URL:https://fillum.in/screening/6805
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: Gully Labs\n\nA drink and a Snack by Subko included\n\nMore info / Tickets: https://fillum.in/p/512
+DURATION:PT2H
+LOCATION:Gully Labs\, Panchsheel
+DTSTART:20261213T113000Z
+SUMMARY:Ustad Bantoo (2026)
+UID:d5268900-85ff-42e1-af31-605cc78e30b4@d526.org
+URL:https://fillum.in/p/512
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: Kriti Film Club\n\n\n\nMore info / Tickets: https://fillum.in/screening/6716
+DURATION:PT2H
+LOCATION:Museo Camera\, DLF Phase IV
+DTSTART:20261212T113000Z
+SUMMARY:My Radio My Life (2023)
+UID:1c4069bd-54e1-4f3b-9bb7-e5224a523198@1c40.org
+URL:https://fillum.in/screening/6716
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: \n\nAustralian Film Showcase. Free entry on first come first served basis.\n\nMore info / Tickets: https://fillum.in/screening/6736
+DURATION:PT2H
+LOCATION:PVR Icon\, DLF Promenade\, Vasant Kunj
+DTSTART:20261209T123000Z
+SUMMARY:Strictly Ballroom (1992)
+UID:bd758e6b-e980-4998-9589-2499a71e450d@bd75.org
+URL:https://fillum.in/screening/6736
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: Film Heritage Foundation\n\nAs part of Werner Herzog retrospective.\n\nMore info / Tickets: https://fillum.in/screening/6802
+DURATION:PT2H
+LOCATION:India Habitat Centre
+DTSTART:20270130T073000Z
+SUMMARY:Aguirre\, the Wrath of God (1972)
+UID:d9898d43-9b57-4cb6-8959-7da523345175@d989.org
+URL:https://fillum.in/screening/6802
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: Film Heritage Foundation\n\nAs part of Werner Herzog retrospective.\n\nMore info / Tickets: https://fillum.in/screening/6803
+DURATION:PT2H
+LOCATION:India Habitat Centre
+DTSTART:20270130T103000Z
+SUMMARY:Into the Abyss (2011)
+UID:d0549d35-a2df-4634-8d07-fdcda27d312a@d054.org
+URL:https://fillum.in/screening/6803
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: Film Heritage Foundation\n\nRegistration requirement yet to be out. As part of Werner Herzog retrospective. Followed by Q&A.\n\nMore info / Tickets: https://fillum.in/screening/6801
+DURATION:PT2H
+LOCATION:PVR Plaza\, CP
+DTSTART:20270129T123000Z
+SUMMARY:Fitzcarraldo (1982)
+UID:222f6eb3-2a01-43f7-9a6f-12b588b005f9@222f.org
+URL:https://fillum.in/screening/6801
 END:VEVENT
 END:VCALENDAR
