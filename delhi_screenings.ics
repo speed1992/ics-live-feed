@@ -2,31 +2,22 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
+DESCRIPTION:Host: Film Heritage Foundation\n\nAs part of Werner Herzog retrospective.\n\nMore info / Tickets: https://fillum.in/screening/6802
+DURATION:PT2H
+LOCATION:India Habitat Centre
+DTSTART:20270130T073000Z
+SUMMARY:Aguirre\, the Wrath of God (1972)
+UID:10311d4e-d88a-4bf5-b57e-3858cf9e63d0@1031.org
+URL:https://fillum.in/screening/6802
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Host: Film Heritage Foundation\n\nAs part of Werner Herzog retrospective.\n\nMore info / Tickets: https://fillum.in/screening/6806
 DURATION:PT2H
 LOCATION:India Habitat Centre
 DTSTART:20270131T103000Z
 SUMMARY:Ghost Elephants (2026)
-UID:fa69b3c1-2861-4a53-b37b-f2ac67033401@fa69.org
+UID:c74fb29e-d280-4aef-ba6f-320ed4a845c1@c74f.org
 URL:https://fillum.in/screening/6806
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: Out of Sequence\n\nIn the immense city of Tokyo\, the darkness of the afterlife lures some of its inhabitants desperately trying to escape the sadness and isolation of the modern world.\n\nMore info / Tickets: https://fillum.in/p/519
-DURATION:PT2H
-LOCATION:Jangpura
-DTSTART:20261212T143000Z
-SUMMARY:Pulse (2001)
-UID:b5524fa0-a121-47b2-93ea-ccd52a1a2eda@b552.org
-URL:https://fillum.in/p/519
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: Short Film Tour\n\nShorts In Spotlight\, powered by Short Film Tour\, returns for its fifth edition\, an intimate cinematic evening at NIV Art Centre. This curated showcase brings together a compelling mix of stories exp.. more\n\nMore info / Tickets: https://fillum.in/p/492
-DURATION:PT2H
-LOCATION:Niv Art Centre\, Neb Sarai
-DTSTART:20261212T113000Z
-SUMMARY:SHORTS IN SPOTLIGHT - Vol 5
-UID:5ab886ac-875d-4121-87b5-3fe6e40c917c@5ab8.org
-URL:https://fillum.in/p/492
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Host: Film Heritage Foundation\n\nAs part of Werner Herzog retrospective.\n\nMore info / Tickets: https://fillum.in/screening/6807
@@ -34,7 +25,7 @@ DURATION:PT2H
 LOCATION:India Habitat Centre
 DTSTART:20270131T133000Z
 SUMMARY:Nosferatu the Vampyre (1979)
-UID:6e9dcfd7-b9d9-4013-bb10-9476fccb3e67@6e9d.org
+UID:ee663b01-9b1e-4ecb-99fa-53f7e06dda97@ee66.org
 URL:https://fillum.in/screening/6807
 END:VEVENT
 BEGIN:VEVENT
@@ -43,62 +34,8 @@ DURATION:PT2H
 LOCATION:India Habitat Centre
 DTSTART:20270130T103000Z
 SUMMARY:Into the Abyss (2011)
-UID:f00b83f2-406e-4da6-910d-7f46c27e5ab9@f00b.org
+UID:30499efe-03d8-4e97-bd90-51afbf6e2fa7@3049.org
 URL:https://fillum.in/screening/6803
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: India International Centre\n\nFree entry.\n\nMore info / Tickets: https://fillum.in/screening/6826
-DURATION:PT2H
-LOCATION:C. D. Deshmukh Auditorium\, India International Centre
-DTSTART:20261214T123000Z
-SUMMARY:Shankar's Fairies (2021)
-UID:d123eb75-c36a-42af-aa69-04f5897b58c9@d123.org
-URL:https://fillum.in/screening/6826
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: Film Heritage Foundation\n\nAs part of Werner Herzog retrospective.\n\nMore info / Tickets: https://fillum.in/screening/6805
-DURATION:PT2H
-LOCATION:India Habitat Centre
-DTSTART:20270131T073000Z
-SUMMARY:Grizzly Man (2005)
-UID:84d57e9a-fff2-44ba-945f-06259ae1b52d@84d5.org
-URL:https://fillum.in/screening/6805
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: Out of Sequence\n\nA killer is released from prison and breaks into a remote home to kill a woman\, her handicapped son and her pretty daughter.\n\nMore info / Tickets: https://fillum.in/p/519
-DURATION:PT2H
-LOCATION:Jangpura
-DTSTART:20261212T063000Z
-SUMMARY:Angst (1983)
-UID:631f78aa-9c67-45e0-a779-b20621ec6bc5@631f.org
-URL:https://fillum.in/p/519
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: Film Heritage Foundation\n\nAs part of Werner Herzog retrospective.\n\nMore info / Tickets: https://fillum.in/screening/6804
-DURATION:PT2H
-LOCATION:India Habitat Centre
-DTSTART:20270130T133000Z
-SUMMARY:Encounters at the End of the World (2008)
-UID:8ceb425a-c0b1-4cea-8586-c7a5f4cd28d8@8ceb.org
-URL:https://fillum.in/screening/6804
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: Kriti Film Club\n\n\n\nMore info / Tickets: https://fillum.in/screening/6716
-DURATION:PT2H
-LOCATION:Museo Camera\, DLF Phase IV
-DTSTART:20261212T113000Z
-SUMMARY:My Radio My Life (2023)
-UID:139edb65-1e1b-4d04-8667-00278dfe6796@139e.org
-URL:https://fillum.in/screening/6716
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: Out of Sequence\n\nTwo sisters return home after a stay in a mental institution\, only to face disturbing events and a strained relationship with their stepmother. As eerie occurrences unfold\, dark family secrets begin.. more\n\nMore info / Tickets: https://fillum.in/p/519
-DURATION:PT2H
-LOCATION:Jangpura
-DTSTART:20261212T123000Z
-SUMMARY:A Tale of Two Sisters (2003)
-UID:07ed8592-0f7c-4f9d-baa4-2f6f717ff7d2@07ed.org
-URL:https://fillum.in/p/519
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Host: Film Heritage Foundation\n\nRegistration requirement yet to be out. As part of Werner Herzog retrospective. Followed by Q&A.\n\nMore info / Tickets: https://fillum.in/screening/6801
@@ -106,35 +43,17 @@ DURATION:PT2H
 LOCATION:PVR Plaza\, CP
 DTSTART:20270129T123000Z
 SUMMARY:Fitzcarraldo (1982)
-UID:823b69a7-6cac-4540-9423-8fe871fcc506@823b.org
+UID:226cd197-3d9f-4b0e-a2c7-c843517a8ae9@226c.org
 URL:https://fillum.in/screening/6801
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Host: Cinergy Club\n\nFour films. Five live music performances. Art\, creativity and an evening under the open sky.\n\nExperience a night where cinema\, music and art come together at Cinergy Expressions: Under the Stars .. more\n\nMore info / Tickets: https://fillum.in/p/521
+DESCRIPTION:Host: India International Centre\n\nFree entry.\n\nMore info / Tickets: https://fillum.in/screening/6826
 DURATION:PT2H
-LOCATION:D9\, Vasant Kunj
-DTSTART:20261212T113000Z
-SUMMARY:Cinergy Expressions
-UID:97922d68-9f75-44ec-b7bb-5f23c7cd6938@9792.org
-URL:https://fillum.in/p/521
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: Films From Underground\n\nBringing Gubbara Entertainment to Hometown at Films From Underground.\n\nAn afternoon of four shorts from the Gubbara house\, with four filmmakers and four very different frames: a child's gaze\, a fa.. more\n\nMore info / Tickets: https://fillum.in/p/522
-DURATION:PT2H
-LOCATION:Saket Social\, DLF Avenue\, New Delhi
-DTSTART:20261220T090000Z
-SUMMARY:Hometown by Films From Underground ft. Gubbara Entertainment
-UID:5f5a07bd-d98d-4cbb-a9cc-674a973d1586@5f5a.org
-URL:https://fillum.in/p/522
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: Out of Sequence\n\nWhen Oskar\, a sensitive\, bullied 12-year-old boy\, meets his new neighbor\, the mysterious and moody Eli\, they strike up a friendship. Initially reserved with each other\, Oskar and Eli slowly form a c.. more\n\nMore info / Tickets: https://fillum.in/p/519
-DURATION:PT2H
-LOCATION:Jangpura
-DTSTART:20261212T103000Z
-SUMMARY:Let the Right One In (2008)
-UID:cda328b5-6dc2-4f71-9dee-118da5e7a2b1@cda3.org
-URL:https://fillum.in/p/519
+LOCATION:C. D. Deshmukh Auditorium\, India International Centre
+DTSTART:20261214T123000Z
+SUMMARY:Shankar's Fairies (2021)
+UID:be2ecb26-162a-4ced-bf7d-875cacf8a02a@be2e.org
+URL:https://fillum.in/screening/6826
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Host: India International Centre\n\nFree entry.\n\n· Shepherdess of the Glaciers (Stanzin Dorjai Gya\, Christiane Mordelet)\n· RolGol (Karan Worah)\n· Between Herd & Horizon (Jaideep Singh Kanyal\, Namgyal Tsering)\n· Nomads Under t.. more\n\nMore info / Tickets: https://fillum.in/event/6831
@@ -142,26 +61,8 @@ DURATION:PT2H
 LOCATION:IIC Annexe - Lecture Room 1
 DTSTART:20261219T053000Z
 SUMMARY:Someplace Else - A series of films on Pastoralism
-UID:9b74b622-b0a7-4328-ba06-e3a77359a21d@9b74.org
+UID:2e2d8017-c7f6-4c43-ab8b-24ff0dacf621@2e2d.org
 URL:https://fillum.in/event/6831
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: Film Heritage Foundation\n\nAs part of Werner Herzog retrospective.\n\nMore info / Tickets: https://fillum.in/screening/6802
-DURATION:PT2H
-LOCATION:India Habitat Centre
-DTSTART:20270130T073000Z
-SUMMARY:Aguirre\, the Wrath of God (1972)
-UID:3c841c1f-c023-4b77-8f24-43f7ba568306@3c84.org
-URL:https://fillum.in/screening/6802
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: India International Centre\n\nFree entry.\n\nMore info / Tickets: https://fillum.in/screening/6828
-DURATION:PT2H
-LOCATION:IIC Annexe - Lecture Room 1
-DTSTART:20261224T123000Z
-SUMMARY:Fantastic Voyage (1966)
-UID:7949b1ec-4dda-45e3-88b1-9a3741f714b4@7949.org
-URL:https://fillum.in/screening/6828
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Host: India International Centre\n\nFree entry.\n\nMore info / Tickets: https://fillum.in/screening/6832
@@ -169,26 +70,17 @@ DURATION:PT2H
 LOCATION:IIC Annexe - Lecture Room 1
 DTSTART:20261220T130000Z
 SUMMARY:Under the Open Sky (2025)
-UID:11f2a53e-c4a0-44b7-894e-ed4618219391@11f2.org
+UID:90df8f25-4cde-4a85-ad6e-00e0576f2b67@90df.org
 URL:https://fillum.in/screening/6832
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Host: Out of Sequence\n\nA singular work in film history\, Chantal Akerman’s Jeanne Dielman meticulously details\, with a sense of impending doom\, the daily routine of a middle-aged widow\, whose chores include making the be.. more\n\nMore info / Tickets: https://fillum.in/p/514
+DESCRIPTION:Host: Film Heritage Foundation\n\nAs part of Werner Herzog retrospective.\n\nMore info / Tickets: https://fillum.in/screening/6805
 DURATION:PT2H
-LOCATION:mool\, south ex II
-DTSTART:20261219T063000Z
-SUMMARY:Jeanne Dielman\, 23\, quai du Commerce\, 1080 Bruxelles (1975)
-UID:abe4ecd8-bef7-4d29-9ec4-243ee6556531@abe4.org
-URL:https://fillum.in/p/514
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: Out of Sequence\n\nEleven disparate adolescents\, gathered for a skiing camp at an isolated winter resort\, find themselves preyed upon and set against one another by their three mysterious instructors.\n\nMore info / Tickets: https://fillum.in/p/519
-DURATION:PT2H
-LOCATION:Jangpura
-DTSTART:20261212T083000Z
-SUMMARY:Wolf's Hole (1987)
-UID:32774ed6-5079-4cde-a918-9acb5b04eadd@3277.org
-URL:https://fillum.in/p/519
+LOCATION:India Habitat Centre
+DTSTART:20270131T073000Z
+SUMMARY:Grizzly Man (2005)
+UID:44f80fe6-80c0-416e-a68c-219d3f3a385b@44f8.org
+URL:https://fillum.in/screening/6805
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Host: Gully Labs\n\nA drink and a Snack by Subko included\n\nMore info / Tickets: https://fillum.in/p/512
@@ -196,26 +88,8 @@ DURATION:PT2H
 LOCATION:Gully Labs\, Panchsheel
 DTSTART:20261213T113000Z
 SUMMARY:Ustad Bantoo (2026)
-UID:60b10f8b-1aad-440c-b999-343bcd3a1d0f@60b1.org
+UID:0da1ae46-125e-44e2-8b7e-c359793a98e9@0da1.org
 URL:https://fillum.in/p/512
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: Studio Montage\n\nOrganized by Progressive Artists' League. Post Screening Discussion.\nScreening will be followed by a Reading and Discussion Session on - 'A Necessary Observation on the Struggle Against Barbarism' .. more\n\nMore info / Tickets: https://fillum.in/screening/6818
-DURATION:PT2H
-LOCATION:267 - 3rd floor\, Pocket B\, Sukhdev Vihar
-DTSTART:20261212T083000Z
-SUMMARY:Amen. (2002)
-UID:f4b56092-9bce-4102-8de7-ca3475bea909@f4b5.org
-URL:https://fillum.in/screening/6818
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: Out of Sequence\n\nBéla Tarr’s 1994 masterpiece immerses viewers in the darkest\, dankest\, grimmest and most godforsaken of worlds — a derelict Hungarian village\, its inhabitants adrift after the fall of Communism.. more\n\nMore info / Tickets: https://fillum.in/p/491
-DURATION:PT2H
-LOCATION:Mool\, South Ex II
-DTSTART:20261213T063000Z
-SUMMARY:Satantango (1994)
-UID:6973a034-0335-47eb-98f7-16123b17b038@6973.org
-URL:https://fillum.in/p/491
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Host: The World Cinema Club\n\nThe post-screening discussion will be moderated by Ekta Gulyani\, founder of The World Cinema Club.\n\nThrough the central character's experiences of unemployment\, dignity\, self-worth\, we will see w.. more\n\nMore info / Tickets: https://fillum.in/p/503
@@ -223,7 +97,52 @@ DURATION:PT2H
 LOCATION:W.I.P aDDa\, Lado Sarai
 DTSTART:20261226T103000Z
 SUMMARY:The Measure of a Man (2015)
-UID:4ee0667e-6351-4e25-ae56-60198b8e0879@4ee0.org
+UID:b9eaf348-feb3-4b60-acbc-7a2c9bdbe995@b9ea.org
 URL:https://fillum.in/p/503
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: India International Centre\n\nFree entry.\n\nMore info / Tickets: https://fillum.in/screening/6828
+DURATION:PT2H
+LOCATION:IIC Annexe - Lecture Room 1
+DTSTART:20261224T123000Z
+SUMMARY:Fantastic Voyage (1966)
+UID:53d8baa9-f946-481c-94ce-af3e43d94b06@53d8.org
+URL:https://fillum.in/screening/6828
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: Out of Sequence\n\nBéla Tarr’s 1994 masterpiece immerses viewers in the darkest\, dankest\, grimmest and most godforsaken of worlds — a derelict Hungarian village\, its inhabitants adrift after the fall of Communism.. more\n\nMore info / Tickets: https://fillum.in/p/491
+DURATION:PT2H
+LOCATION:Mool\, South Ex II
+DTSTART:20261213T063000Z
+SUMMARY:Satantango (1994)
+UID:8589bc8e-35cf-49e3-9b5f-04963611a57b@8589.org
+URL:https://fillum.in/p/491
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: Films From Underground\n\nBringing Gubbara Entertainment to Hometown at Films From Underground.\n\nAn afternoon of four shorts from the Gubbara house\, with four filmmakers and four very different frames: a child's gaze\, a fa.. more\n\nMore info / Tickets: https://fillum.in/p/522
+DURATION:PT2H
+LOCATION:Saket Social\, DLF Avenue\, New Delhi
+DTSTART:20261220T090000Z
+SUMMARY:Hometown by Films From Underground ft. Gubbara Entertainment
+UID:96ae6ef5-5978-4d17-a2c1-9567a1000f10@96ae.org
+URL:https://fillum.in/p/522
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: Film Heritage Foundation\n\nAs part of Werner Herzog retrospective.\n\nMore info / Tickets: https://fillum.in/screening/6804
+DURATION:PT2H
+LOCATION:India Habitat Centre
+DTSTART:20270130T133000Z
+SUMMARY:Encounters at the End of the World (2008)
+UID:82163f6e-dfbe-409c-b8de-365d12eae250@8216.org
+URL:https://fillum.in/screening/6804
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: Out of Sequence\n\nA singular work in film history\, Chantal Akerman’s Jeanne Dielman meticulously details\, with a sense of impending doom\, the daily routine of a middle-aged widow\, whose chores include making the be.. more\n\nMore info / Tickets: https://fillum.in/p/514
+DURATION:PT2H
+LOCATION:mool\, south ex II
+DTSTART:20261219T063000Z
+SUMMARY:Jeanne Dielman\, 23\, quai du Commerce\, 1080 Bruxelles (1975)
+UID:960a0394-03ae-46c7-a201-a161e596048d@960a.org
+URL:https://fillum.in/p/514
 END:VEVENT
 END:VCALENDAR
