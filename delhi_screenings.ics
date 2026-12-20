@@ -2,103 +2,13 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:Host: The World Cinema Club\n\nThe post-screening discussion will be moderated by Ekta Gulyani\, founder of The World Cinema Club.\n\nThrough the central character's experiences of unemployment\, dignity\, self-worth\, we will see w.. more\n\nMore info / Tickets: https://fillum.in/p/503
+DESCRIPTION:Host: Films From Underground\n\nBringing Gubbara Entertainment to Hometown at Films From Underground.\n\nAn afternoon of four shorts from the Gubbara house\, with four filmmakers and four very different frames: a child's gaze\, a fa.. more\n\nMore info / Tickets: https://fillum.in/p/522
 DURATION:PT2H
-LOCATION:W.I.P aDDa\, Lado Sarai
-DTSTART:20261226T103000Z
-SUMMARY:The Measure of a Man (2015)
-UID:a4594efc-00ec-4799-aacf-a2f930df52f1@a459.org
-URL:https://fillum.in/p/503
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: India International Centre\n\nFree entry.\n\nMore info / Tickets: https://fillum.in/screening/6828
-DURATION:PT2H
-LOCATION:IIC Annexe - Lecture Room 1
-DTSTART:20261224T123000Z
-SUMMARY:Fantastic Voyage (1966)
-UID:56dbf6d4-c47a-4076-bb89-299d06709db5@56db.org
-URL:https://fillum.in/screening/6828
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: Arthshila Delhi\n\nFree entry.\n\nMore info / Tickets: https://fillum.in/screening/6837
-DURATION:PT2H
-LOCATION:Arthshila\, Okhla Phase II
-DTSTART:20261220T103000Z
-SUMMARY:Anjuman (1986)
-UID:69cfcce0-9af0-4c2c-8f7b-d588e35a252f@69cf.org
-URL:https://fillum.in/screening/6837
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: Film Heritage Foundation\n\nRegistration requirement yet to be out. As part of Werner Herzog retrospective. Followed by Q&A.\n\nMore info / Tickets: https://fillum.in/screening/6801
-DURATION:PT2H
-LOCATION:PVR Plaza\, CP
-DTSTART:20270129T123000Z
-SUMMARY:Fitzcarraldo (1982)
-UID:ae00abaa-4892-4d8b-b42f-4ee0d61ca5f2@ae00.org
-URL:https://fillum.in/screening/6801
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: Arthshila Delhi\n\nFree entry.\n\nMore info / Tickets: https://fillum.in/screening/6838
-DURATION:PT2H
-LOCATION:Arthshila\, Okhla Phase II
-DTSTART:20261227T103000Z
-SUMMARY:Empire of Threads (2016)
-UID:6b756c00-fa12-4c5e-aed4-f1aacd323f31@6b75.org
-URL:https://fillum.in/screening/6838
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: Out of Sequence\n\nA Japanese science teacher creates a homemade atomic bomb\, and threatens to use it unless his strange demands\, which include a Rolling Stones concert\, are met.\n\nMore info / Tickets: https://fillum.in/p/525
-DURATION:PT2H
-LOCATION:mool\, south ex II
-DTSTART:20261220T073000Z
-SUMMARY:The Man Who Stole the Sun (1979)
-UID:784bec9e-2118-4d9f-be07-c1ff366a64ee@784b.org
-URL:https://fillum.in/p/525
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: Film Heritage Foundation\n\nAs part of Werner Herzog retrospective.\n\nMore info / Tickets: https://fillum.in/screening/6802
-DURATION:PT2H
-LOCATION:India Habitat Centre
-DTSTART:20270130T073000Z
-SUMMARY:Aguirre\, the Wrath of God (1972)
-UID:59f2c6f1-35ad-46fd-98f9-27f7e2ca77d5@59f2.org
-URL:https://fillum.in/screening/6802
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: Film Heritage Foundation\n\nAs part of Werner Herzog retrospective.\n\nMore info / Tickets: https://fillum.in/screening/6804
-DURATION:PT2H
-LOCATION:India Habitat Centre
-DTSTART:20270130T133000Z
-SUMMARY:Encounters at the End of the World (2008)
-UID:1f5be3fa-d803-4266-a337-6d64828feb97@1f5b.org
-URL:https://fillum.in/screening/6804
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: Film Heritage Foundation\n\nAs part of Werner Herzog retrospective.\n\nMore info / Tickets: https://fillum.in/screening/6805
-DURATION:PT2H
-LOCATION:India Habitat Centre
-DTSTART:20270131T073000Z
-SUMMARY:Grizzly Man (2005)
-UID:42af0e36-37d5-404c-af69-72efe83efcb1@42af.org
-URL:https://fillum.in/screening/6805
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: Out of Sequence\n\nAbandoned by their mother\, four children try to forge a life within the confines of a small Tokyo apartment. Devising their own set of rules\, the children find a way to sustain themselves until they.. more\n\nMore info / Tickets: https://fillum.in/p/525
-DURATION:PT2H
-LOCATION:mool\, south ex II
-DTSTART:20261220T103000Z
-SUMMARY:Nobody Knows (2004)
-UID:27e9e919-82c9-4f90-881e-18c80d129a76@27e9.org
-URL:https://fillum.in/p/525
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: Meraki Productions\n\nWe Cry Together is a short film directed by Abhinav KJ and produced by Meraki Productions.\n\nPremise\nA romantic drama thriller about Ayaan who is frustrated by his constant arguments with his part.. more\n\nMore info / Tickets: https://fillum.in/p/528
-DURATION:PT2H
-LOCATION:Karkhana Collective\, Mahavir Enclave
-DTSTART:20261226T103000Z
-SUMMARY:We Cry Together (2026)
-UID:f9618069-7322-4492-a7d8-8995c728bc6a@f961.org
-URL:https://fillum.in/p/528
+LOCATION:Saket Social\, DLF Avenue\, New Delhi
+DTSTART:20261220T090000Z
+SUMMARY:Hometown by Films From Underground ft. Gubbara Entertainment
+UID:eab3fb4f-6896-465c-b58c-2fbcd7840bbb@eab3.org
+URL:https://fillum.in/p/522
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Host: India International Centre\n\nFree entry.\n\nMore info / Tickets: https://fillum.in/screening/6832
@@ -106,8 +16,17 @@ DURATION:PT2H
 LOCATION:IIC Annexe - Lecture Room 1
 DTSTART:20261220T130000Z
 SUMMARY:Under the Open Sky (2025)
-UID:4c9394d9-1000-421b-82f0-6bde5c75f1d6@4c93.org
+UID:29729ca9-844b-44cc-a202-d4779cd8119b@2972.org
 URL:https://fillum.in/screening/6832
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: Film Heritage Foundation\n\nAs part of Werner Herzog retrospective.\n\nMore info / Tickets: https://fillum.in/screening/6805
+DURATION:PT2H
+LOCATION:India Habitat Centre
+DTSTART:20270131T073000Z
+SUMMARY:Grizzly Man (2005)
+UID:650c5c3b-5e0c-46de-a791-9d8109a567cd@650c.org
+URL:https://fillum.in/screening/6805
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Host: Film Heritage Foundation\n\nAs part of Werner Herzog retrospective.\n\nMore info / Tickets: https://fillum.in/screening/6806
@@ -115,7 +34,7 @@ DURATION:PT2H
 LOCATION:India Habitat Centre
 DTSTART:20270131T103000Z
 SUMMARY:Ghost Elephants (2026)
-UID:2068bdac-67c0-4312-9725-76c84f240510@2068.org
+UID:1cc5a719-00c3-4ba7-9a0b-95c1c3a6beea@1cc5.org
 URL:https://fillum.in/screening/6806
 END:VEVENT
 BEGIN:VEVENT
@@ -124,8 +43,26 @@ DURATION:PT2H
 LOCATION:mool\, south ex II
 DTSTART:20261220T133000Z
 SUMMARY:Serpent's Path (1998)
-UID:660ee639-dc28-4708-93cb-b295e9a0f22a@660e.org
+UID:7d27529e-416b-4cb8-af85-cb7853c19f95@7d27.org
 URL:https://fillum.in/p/525
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: Film Heritage Foundation\n\nAs part of Werner Herzog retrospective.\n\nMore info / Tickets: https://fillum.in/screening/6802
+DURATION:PT2H
+LOCATION:India Habitat Centre
+DTSTART:20270130T073000Z
+SUMMARY:Aguirre\, the Wrath of God (1972)
+UID:26100442-159c-43a6-9d74-604d2367e2f9@2610.org
+URL:https://fillum.in/screening/6802
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: The World Cinema Club\n\nThe post-screening discussion will be moderated by Ekta Gulyani\, founder of The World Cinema Club.\n\nThrough the central character's experiences of unemployment\, dignity\, self-worth\, we will see w.. more\n\nMore info / Tickets: https://fillum.in/p/503
+DURATION:PT2H
+LOCATION:W.I.P aDDa\, Lado Sarai
+DTSTART:20261226T103000Z
+SUMMARY:The Measure of a Man (2015)
+UID:f839bbed-248f-4fbe-8d77-8ac955450817@f839.org
+URL:https://fillum.in/p/503
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Host: Film Heritage Foundation\n\nAs part of Werner Herzog retrospective.\n\nMore info / Tickets: https://fillum.in/screening/6807
@@ -133,17 +70,71 @@ DURATION:PT2H
 LOCATION:India Habitat Centre
 DTSTART:20270131T133000Z
 SUMMARY:Nosferatu the Vampyre (1979)
-UID:fcf7a40e-6605-4c8d-a459-cf6cf828210a@fcf7.org
+UID:55c75e8f-9728-40fe-a819-39de77aa5da5@55c7.org
 URL:https://fillum.in/screening/6807
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Host: Films From Underground\n\nBringing Gubbara Entertainment to Hometown at Films From Underground.\n\nAn afternoon of four shorts from the Gubbara house\, with four filmmakers and four very different frames: a child's gaze\, a fa.. more\n\nMore info / Tickets: https://fillum.in/p/522
+DESCRIPTION:Host: India International Centre\n\nFree entry.\n\nMore info / Tickets: https://fillum.in/screening/6828
 DURATION:PT2H
-LOCATION:Saket Social\, DLF Avenue\, New Delhi
-DTSTART:20261220T090000Z
-SUMMARY:Hometown by Films From Underground ft. Gubbara Entertainment
-UID:1bcfdbc6-e32c-49d8-9149-085c7364aea5@1bcf.org
-URL:https://fillum.in/p/522
+LOCATION:IIC Annexe - Lecture Room 1
+DTSTART:20261224T123000Z
+SUMMARY:Fantastic Voyage (1966)
+UID:49f522a4-b9bb-4500-a805-feaf7fa4840b@49f5.org
+URL:https://fillum.in/screening/6828
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: Meraki Productions\n\nWe Cry Together is a short film directed by Abhinav KJ and produced by Meraki Productions.\n\nPremise\nA romantic drama thriller about Ayaan who is frustrated by his constant arguments with his part.. more\n\nMore info / Tickets: https://fillum.in/p/528
+DURATION:PT2H
+LOCATION:Karkhana Collective\, Mahavir Enclave
+DTSTART:20261226T103000Z
+SUMMARY:We Cry Together (2026)
+UID:021b08e5-89ed-4c8c-8a9f-28af60123b7d@021b.org
+URL:https://fillum.in/p/528
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: Arthshila Delhi\n\nFree entry.\n\nMore info / Tickets: https://fillum.in/screening/6837
+DURATION:PT2H
+LOCATION:Arthshila\, Okhla Phase II
+DTSTART:20261220T103000Z
+SUMMARY:Anjuman (1986)
+UID:e3e11973-60ac-4d6c-9f04-1be3c242f210@e3e1.org
+URL:https://fillum.in/screening/6837
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: Film Heritage Foundation\n\nAs part of Werner Herzog retrospective.\n\nMore info / Tickets: https://fillum.in/screening/6804
+DURATION:PT2H
+LOCATION:India Habitat Centre
+DTSTART:20270130T133000Z
+SUMMARY:Encounters at the End of the World (2008)
+UID:49a5b42b-b669-4408-9aaa-ddb6530d8207@49a5.org
+URL:https://fillum.in/screening/6804
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: Arthshila Delhi\n\nFree entry.\n\nMore info / Tickets: https://fillum.in/screening/6838
+DURATION:PT2H
+LOCATION:Arthshila\, Okhla Phase II
+DTSTART:20261227T103000Z
+SUMMARY:Empire of Threads (2016)
+UID:8019918f-e9b9-455f-82ee-3877641ad4fd@8019.org
+URL:https://fillum.in/screening/6838
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: Film Heritage Foundation\n\nRegistration requirement yet to be out. As part of Werner Herzog retrospective. Followed by Q&A.\n\nMore info / Tickets: https://fillum.in/screening/6801
+DURATION:PT2H
+LOCATION:PVR Plaza\, CP
+DTSTART:20270129T123000Z
+SUMMARY:Fitzcarraldo (1982)
+UID:6ed3d88d-3c73-4e56-8c07-c9c2d242b8a9@6ed3.org
+URL:https://fillum.in/screening/6801
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: Out of Sequence\n\nAbandoned by their mother\, four children try to forge a life within the confines of a small Tokyo apartment. Devising their own set of rules\, the children find a way to sustain themselves until they.. more\n\nMore info / Tickets: https://fillum.in/p/525
+DURATION:PT2H
+LOCATION:mool\, south ex II
+DTSTART:20261220T103000Z
+SUMMARY:Nobody Knows (2004)
+UID:a285442c-8072-45a1-89dd-b9352c314ea5@a285.org
+URL:https://fillum.in/p/525
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Host: Film Heritage Foundation\n\nAs part of Werner Herzog retrospective.\n\nMore info / Tickets: https://fillum.in/screening/6803
@@ -151,7 +142,16 @@ DURATION:PT2H
 LOCATION:India Habitat Centre
 DTSTART:20270130T103000Z
 SUMMARY:Into the Abyss (2011)
-UID:48d6a477-f0b2-45a8-902c-58d41d42e767@48d6.org
+UID:8cdbce30-9f55-4250-861c-b3741239e360@8cdb.org
 URL:https://fillum.in/screening/6803
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: \n\nBy Campaign Against State Repression. There will also be a discussion on the custodial death of Vishal Singh.\n\nMore info / Tickets: https://fillum.in/screening/6867
+DURATION:PT2H
+LOCATION:HKS Surjeet Bhawan\, ITO
+DTSTART:20261220T093000Z
+SUMMARY:Myrmidons on Our Doorstep (2026)
+UID:337a61f7-17b2-4204-8e69-be1e5c0e211b@337a.org
+URL:https://fillum.in/screening/6867
 END:VEVENT
 END:VCALENDAR
