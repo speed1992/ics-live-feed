@@ -2,40 +2,22 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:Host: Meraki Productions\n\nWe Cry Together is a short film directed by Abhinav KJ and produced by Meraki Productions.\n\nPremise\nA romantic drama thriller about Ayaan who is frustrated by his constant arguments with his part.. more\n\nMore info / Tickets: https://fillum.in/p/528
-DURATION:PT2H
-LOCATION:Karkhana Collective\, Mahavir Enclave
-DTSTART:20261226T103000Z
-SUMMARY:We Cry Together (2026)
-UID:22d85d5e-687a-4b99-b24f-0d5d772dd018@22d8.org
-URL:https://fillum.in/p/528
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: Arthshila Delhi\n\nFree entry.\n\nMore info / Tickets: https://fillum.in/screening/6838
-DURATION:PT2H
-LOCATION:Arthshila\, Okhla Phase II
-DTSTART:20261227T103000Z
-SUMMARY:Empire of Threads (2016)
-UID:60365a43-b37f-41aa-b08c-da0fbdc5c533@6036.org
-URL:https://fillum.in/screening/6838
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: The World Cinema Club\n\nThe post-screening discussion will be moderated by Ekta Gulyani\, founder of The World Cinema Club.\n\nThrough the central character's experiences of unemployment\, dignity\, self-worth\, we will see w.. more\n\nMore info / Tickets: https://fillum.in/p/503
-DURATION:PT2H
-LOCATION:W.I.P aDDa\, Lado Sarai
-DTSTART:20261226T103000Z
-SUMMARY:The Measure of a Man (2015)
-UID:e5713e91-24a5-4042-b112-85c51e3741a2@e571.org
-URL:https://fillum.in/p/503
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: Film Heritage Foundation\n\nAs part of Werner Herzog retrospective.\n\nMore info / Tickets: https://fillum.in/screening/6802
+DESCRIPTION:Host: Film Heritage Foundation\n\nAs part of Werner Herzog retrospective.\n\nMore info / Tickets: https://fillum.in/screening/6807
 DURATION:PT2H
 LOCATION:India Habitat Centre
-DTSTART:20270130T073000Z
-SUMMARY:Aguirre\, the Wrath of God (1972)
-UID:c4a3a8a9-a15f-4304-b041-694dd7288b97@c4a3.org
-URL:https://fillum.in/screening/6802
+DTSTART:20270131T133000Z
+SUMMARY:Nosferatu the Vampyre (1979)
+UID:6e880f5b-08b1-429f-ba47-f3016b4c7a33@6e88.org
+URL:https://fillum.in/screening/6807
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: Film Heritage Foundation\n\nAs part of Werner Herzog retrospective.\n\nMore info / Tickets: https://fillum.in/screening/6805
+DURATION:PT2H
+LOCATION:India Habitat Centre
+DTSTART:20270131T073000Z
+SUMMARY:Grizzly Man (2005)
+UID:b9387e6b-6f5a-48bd-af37-109cb4efcd59@b938.org
+URL:https://fillum.in/screening/6805
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Host: Film Heritage Foundation\n\nAs part of Werner Herzog retrospective.\n\nMore info / Tickets: https://fillum.in/screening/6803
@@ -43,26 +25,8 @@ DURATION:PT2H
 LOCATION:India Habitat Centre
 DTSTART:20270130T103000Z
 SUMMARY:Into the Abyss (2011)
-UID:cb241d73-44c4-489c-83f5-ff1791e55805@cb24.org
+UID:49b5e771-2503-48b3-866e-30dff3d22edb@49b5.org
 URL:https://fillum.in/screening/6803
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: Film Heritage Foundation\n\nAs part of Werner Herzog retrospective.\n\nMore info / Tickets: https://fillum.in/screening/6807
-DURATION:PT2H
-LOCATION:India Habitat Centre
-DTSTART:20270131T133000Z
-SUMMARY:Nosferatu the Vampyre (1979)
-UID:5bf40d04-0faa-4e78-af93-b232956edba6@5bf4.org
-URL:https://fillum.in/screening/6807
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: Film Heritage Foundation\n\nAs part of Werner Herzog retrospective.\n\nMore info / Tickets: https://fillum.in/screening/6804
-DURATION:PT2H
-LOCATION:India Habitat Centre
-DTSTART:20270130T133000Z
-SUMMARY:Encounters at the End of the World (2008)
-UID:beffb1d7-bf02-4443-8747-9a8da3553ebe@beff.org
-URL:https://fillum.in/screening/6804
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Host: Attic 77\n\nA curated lens on stories that matter.\n\n· Tana Bana by Jayati Wadhawan\nThe documentary captures the lives of migrant women who have been weaving Khadi in Punjab for over 40 years\, using the stag.. more\n\nMore info / Tickets: https://fillum.in/p/534
@@ -70,8 +34,44 @@ DURATION:PT2H
 LOCATION:Attic 77\, GK-2
 DTSTART:20261227T120000Z
 SUMMARY:In Focus - Documentary Screenings
-UID:951a0ecb-c514-42eb-8485-165e3eabc67e@951a.org
+UID:fe349081-5e30-4bc7-9601-eddb480d1dff@fe34.org
 URL:https://fillum.in/p/534
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: Film Heritage Foundation\n\nAs part of Werner Herzog retrospective.\n\nMore info / Tickets: https://fillum.in/screening/6804
+DURATION:PT2H
+LOCATION:India Habitat Centre
+DTSTART:20270130T133000Z
+SUMMARY:Encounters at the End of the World (2008)
+UID:9029e7ac-5e9e-4894-afcb-4c120a7dc790@9029.org
+URL:https://fillum.in/screening/6804
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: The World Cinema Club\n\nThe post-screening discussion will be moderated by Ekta Gulyani\, founder of The World Cinema Club.\n\nThrough the central character's experiences of unemployment\, dignity\, self-worth\, we will see w.. more\n\nMore info / Tickets: https://fillum.in/p/503
+DURATION:PT2H
+LOCATION:W.I.P aDDa\, Lado Sarai
+DTSTART:20261226T103000Z
+SUMMARY:The Measure of a Man (2015)
+UID:7d843246-7ac7-4113-b175-1dc8c0f3755b@7d84.org
+URL:https://fillum.in/p/503
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: Film Heritage Foundation\n\nRegistration requirement yet to be out. As part of Werner Herzog retrospective. Followed by Q&A.\n\nMore info / Tickets: https://fillum.in/screening/6801
+DURATION:PT2H
+LOCATION:PVR Plaza\, CP
+DTSTART:20270129T123000Z
+SUMMARY:Fitzcarraldo (1982)
+UID:ce50b501-2998-41d6-9c7d-60cba843deca@ce50.org
+URL:https://fillum.in/screening/6801
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: Meraki Productions\n\nWe Cry Together is a short film directed by Abhinav KJ and produced by Meraki Productions.\n\nPremise\nA romantic drama thriller about Ayaan who is frustrated by his constant arguments with his part.. more\n\nMore info / Tickets: https://fillum.in/p/528
+DURATION:PT2H
+LOCATION:Karkhana Collective\, Mahavir Enclave
+DTSTART:20261226T103000Z
+SUMMARY:We Cry Together (2026)
+UID:83c0688a-6443-439a-afc4-3e04c14347c5@83c0.org
+URL:https://fillum.in/p/528
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Host: India International Centre\n\nFree entry.\n\nMore info / Tickets: https://fillum.in/screening/6828
@@ -79,7 +79,7 @@ DURATION:PT2H
 LOCATION:IIC Annexe - Lecture Room 1
 DTSTART:20261224T123000Z
 SUMMARY:Fantastic Voyage (1966)
-UID:b0766f06-2312-4415-9fab-5e171a4cf105@b076.org
+UID:11963224-bfd6-44df-92f4-46413e420dfe@1196.org
 URL:https://fillum.in/screening/6828
 END:VEVENT
 BEGIN:VEVENT
@@ -88,25 +88,25 @@ DURATION:PT2H
 LOCATION:India Habitat Centre
 DTSTART:20270131T103000Z
 SUMMARY:Ghost Elephants (2026)
-UID:3619cc5c-0a9d-4833-a31d-b3e96f25d03b@3619.org
+UID:37db3ed5-ae3d-4db9-982a-99e795ab9301@37db.org
 URL:https://fillum.in/screening/6806
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Host: Film Heritage Foundation\n\nAs part of Werner Herzog retrospective.\n\nMore info / Tickets: https://fillum.in/screening/6805
+DESCRIPTION:Host: Arthshila Delhi\n\nFree entry.\n\nMore info / Tickets: https://fillum.in/screening/6838
 DURATION:PT2H
-LOCATION:India Habitat Centre
-DTSTART:20270131T073000Z
-SUMMARY:Grizzly Man (2005)
-UID:4856fa54-3d47-4e0b-93da-34cfcab78173@4856.org
-URL:https://fillum.in/screening/6805
+LOCATION:Arthshila\, Okhla Phase II
+DTSTART:20261227T103000Z
+SUMMARY:Empire of Threads (2016)
+UID:9c97bc41-6116-407d-9053-201cc22aa17d@9c97.org
+URL:https://fillum.in/screening/6838
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Host: Film Heritage Foundation\n\nRegistration requirement yet to be out. As part of Werner Herzog retrospective. Followed by Q&A.\n\nMore info / Tickets: https://fillum.in/screening/6801
+DESCRIPTION:Host: Film Heritage Foundation\n\nAs part of Werner Herzog retrospective.\n\nMore info / Tickets: https://fillum.in/screening/6802
 DURATION:PT2H
-LOCATION:PVR Plaza\, CP
-DTSTART:20270129T123000Z
-SUMMARY:Fitzcarraldo (1982)
-UID:d704e195-d88e-48df-a1af-22d6adadb9fa@d704.org
-URL:https://fillum.in/screening/6801
+LOCATION:India Habitat Centre
+DTSTART:20270130T073000Z
+SUMMARY:Aguirre\, the Wrath of God (1972)
+UID:09029b35-e7d3-4a25-8772-482c851c8f70@0902.org
+URL:https://fillum.in/screening/6802
 END:VEVENT
 END:VCALENDAR
