@@ -2,39 +2,21 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:Host: The World Cinema Club\n\nThe post-screening discussion will be moderated by Ekta Gulyani\, founder of The World Cinema Club.\n\nThrough the central character's experiences of unemployment\, dignity\, self-worth\, we will see w.. more\n\nMore info / Tickets: https://fillum.in/p/503
-DURATION:PT2H
-LOCATION:W.I.P aDDa\, Lado Sarai
-DTSTART:20261226T103000Z
-SUMMARY:The Measure of a Man (2015)
-UID:6f04f53b-d9ed-4487-932e-2f94a4c223c1@6f04.org
-URL:https://fillum.in/p/503
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: Film Heritage Foundation\n\nAs part of Werner Herzog retrospective.\n\nMore info / Tickets: https://fillum.in/screening/6802
-DURATION:PT2H
-LOCATION:India Habitat Centre
-DTSTART:20270130T073000Z
-SUMMARY:Aguirre\, the Wrath of God (1972)
-UID:67f42199-931e-471f-81dd-8fbfe6036d39@67f4.org
-URL:https://fillum.in/screening/6802
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Host: Film Heritage Foundation\n\nAs part of Werner Herzog retrospective.\n\nMore info / Tickets: https://fillum.in/screening/6806
 DURATION:PT2H
 LOCATION:India Habitat Centre
 DTSTART:20270131T103000Z
 SUMMARY:Ghost Elephants (2026)
-UID:fd422cd8-159b-479a-8d54-88f9f68af031@fd42.org
+UID:66da4638-a627-4bd6-977b-6d29c0b7227c@66da.org
 URL:https://fillum.in/screening/6806
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Host: Out of Sequence\n\nJean-Luc Godard’s subversive foray into commercial filmmaking is a star-studded Cinemascope epic. Contempt (Le Mépris) stars Michel Piccoli as a screenwriter torn between the demands of a proud E.. more\n\nMore info / Tickets: https://fillum.in/p/536
+DESCRIPTION:Host: Out of Sequence\n\nA high-ranking policeman kills his sadomasochistic mistress and deliberately plants clues indicating his responsibility for the crime in a sardonic test to prove if he is above suspicion.\n\nThe pro.. more\n\nMore info / Tickets: https://fillum.in/p/536
 DURATION:PT2H
 LOCATION:mool\, south ex II
-DTSTART:20261227T070000Z
-SUMMARY:Contempt (1963)
-UID:bbf9a2f6-2208-4dbb-b21b-cb1c5185ace5@bbf9.org
+DTSTART:20261227T093000Z
+SUMMARY:Investigation of a Citizen Above Suspicion (1970)
+UID:6bf31309-d47d-4c04-99ce-36c349638d02@6bf3.org
 URL:https://fillum.in/p/536
 END:VEVENT
 BEGIN:VEVENT
@@ -43,89 +25,8 @@ DURATION:PT2H
 LOCATION:Attic 77\, GK-2
 DTSTART:20261227T120000Z
 SUMMARY:In Focus - Documentary Screenings
-UID:27c29cb1-ef1d-4fbc-9438-18646b7e8daa@27c2.org
+UID:0f0d3401-20b8-4e07-b9bd-cbf87456cef5@0f0d.org
 URL:https://fillum.in/p/534
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: American Center New Delhi\n\nFree entry.\n\nMore info / Tickets: https://fillum.in/screening/6877
-DURATION:PT2H
-LOCATION:American Center\, Kasturba Gandhi Marg
-DTSTART:20270108T083000Z
-SUMMARY:Elvis (2022)
-UID:5db39bf2-8a55-4a90-9aac-291c2858f479@5db3.org
-URL:https://fillum.in/screening/6877
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: Meraki Productions\n\nWe Cry Together is a short film directed by Abhinav KJ and produced by Meraki Productions.\n\nPremise\nA romantic drama thriller about Ayaan who is frustrated by his constant arguments with his part.. more\n\nMore info / Tickets: https://fillum.in/p/528
-DURATION:PT2H
-LOCATION:Karkhana Collective\, Mahavir Enclave
-DTSTART:20261226T103000Z
-SUMMARY:We Cry Together (2026)
-UID:50ee4a8a-ce44-4d83-bb0d-1f7c667525f8@50ee.org
-URL:https://fillum.in/p/528
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: Film Heritage Foundation\n\nAs part of Werner Herzog retrospective.\n\nMore info / Tickets: https://fillum.in/screening/6803
-DURATION:PT2H
-LOCATION:India Habitat Centre
-DTSTART:20270130T103000Z
-SUMMARY:Into the Abyss (2011)
-UID:f9fe95ea-515a-4e5f-b817-aed7b8302814@f9fe.org
-URL:https://fillum.in/screening/6803
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: India International Centre\n\nFree entry.\n\nMore info / Tickets: https://fillum.in/screening/6828
-DURATION:PT2H
-LOCATION:IIC Annexe - Lecture Room 1
-DTSTART:20261224T123000Z
-SUMMARY:Fantastic Voyage (1966)
-UID:260603f7-baa7-423a-a34d-6e71723ea6ca@2606.org
-URL:https://fillum.in/screening/6828
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: Out of Sequence\n\nIn the fifth of their immortal collaborations\, Federico Fellini and the exquisitely expressive Giulietta Masina completed the creation of one of the most indelible characters in all of cinema: Cabir.. more\n\nMore info / Tickets: https://fillum.in/p/536
-DURATION:PT2H
-LOCATION:mool\, south ex II
-DTSTART:20261227T113000Z
-SUMMARY:Nights of Cabiria (1957)
-UID:6753f3c6-5f20-4a1f-9367-401a0a05b9f1@6753.org
-URL:https://fillum.in/p/536
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: Film Heritage Foundation\n\nAs part of Werner Herzog retrospective.\n\nMore info / Tickets: https://fillum.in/screening/6804
-DURATION:PT2H
-LOCATION:India Habitat Centre
-DTSTART:20270130T133000Z
-SUMMARY:Encounters at the End of the World (2008)
-UID:3050a06f-c0d0-405d-9254-25f822942fad@3050.org
-URL:https://fillum.in/screening/6804
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: Alliance Française de Delhi\n\nFree entry.\n\nMore info / Tickets: https://fillum.in/screening/6876
-DURATION:PT2H
-LOCATION:M. L. Bhartia Auditorium\, Alliance Française
-DTSTART:20261224T130000Z
-SUMMARY:On the Edge - Health System in Crisis (2023)
-UID:3c925eb1-f370-4cbf-888b-b7c8db98d7e9@3c92.org
-URL:https://fillum.in/screening/6876
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: Arthshila Delhi\n\nFree entry.\n\nMore info / Tickets: https://fillum.in/screening/6838
-DURATION:PT2H
-LOCATION:Arthshila\, Okhla Phase II
-DTSTART:20261227T103000Z
-SUMMARY:Empire of Threads (2016)
-UID:64ac7e08-df2e-4091-9b1e-21a2d221c043@64ac.org
-URL:https://fillum.in/screening/6838
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: Film Heritage Foundation\n\nAs part of Werner Herzog retrospective.\n\nMore info / Tickets: https://fillum.in/screening/6807
-DURATION:PT2H
-LOCATION:India Habitat Centre
-DTSTART:20270131T133000Z
-SUMMARY:Nosferatu the Vampyre (1979)
-UID:c7bcff43-00c5-490c-9254-db88b95818cc@c7bc.org
-URL:https://fillum.in/screening/6807
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Host: Film Heritage Foundation\n\nAs part of Werner Herzog retrospective.\n\nMore info / Tickets: https://fillum.in/screening/6805
@@ -133,17 +34,44 @@ DURATION:PT2H
 LOCATION:India Habitat Centre
 DTSTART:20270131T073000Z
 SUMMARY:Grizzly Man (2005)
-UID:6960b908-7257-4516-8be4-7c569187f755@6960.org
+UID:d26f716e-2185-4f90-b263-13e42285f24d@d26f.org
 URL:https://fillum.in/screening/6805
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Host: Out of Sequence\n\nA high-ranking policeman kills his sadomasochistic mistress and deliberately plants clues indicating his responsibility for the crime in a sardonic test to prove if he is above suspicion.\n\nThe pro.. more\n\nMore info / Tickets: https://fillum.in/p/536
+DESCRIPTION:Host: Film Heritage Foundation\n\nAs part of Werner Herzog retrospective.\n\nMore info / Tickets: https://fillum.in/screening/6802
+DURATION:PT2H
+LOCATION:India Habitat Centre
+DTSTART:20270130T073000Z
+SUMMARY:Aguirre\, the Wrath of God (1972)
+UID:d99b44e1-1dce-45eb-b23b-9deff6e11e05@d99b.org
+URL:https://fillum.in/screening/6802
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: Out of Sequence\n\nJean-Luc Godard’s subversive foray into commercial filmmaking is a star-studded Cinemascope epic. Contempt (Le Mépris) stars Michel Piccoli as a screenwriter torn between the demands of a proud E.. more\n\nMore info / Tickets: https://fillum.in/p/536
 DURATION:PT2H
 LOCATION:mool\, south ex II
-DTSTART:20261227T093000Z
-SUMMARY:Investigation of a Citizen Above Suspicion (1970)
-UID:df190dc9-1a64-4f06-ae2a-59b159db81d2@df19.org
+DTSTART:20261227T070000Z
+SUMMARY:Contempt (1963)
+UID:bf629ec9-f81a-4523-8c91-dfc64bdeee4c@bf62.org
 URL:https://fillum.in/p/536
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: Arthshila Delhi\n\nFree entry.\n\nMore info / Tickets: https://fillum.in/screening/6838
+DURATION:PT2H
+LOCATION:Arthshila\, Okhla Phase II
+DTSTART:20261227T103000Z
+SUMMARY:Empire of Threads (2016)
+UID:41eca058-718d-4591-925c-bcf13ed3bf2a@41ec.org
+URL:https://fillum.in/screening/6838
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: American Center New Delhi\n\nFree entry.\n\nMore info / Tickets: https://fillum.in/screening/6877
+DURATION:PT2H
+LOCATION:American Center\, Kasturba Gandhi Marg
+DTSTART:20270108T083000Z
+SUMMARY:Elvis (2022)
+UID:d8215910-06ea-4f8a-bf03-417f2dbe959c@d821.org
+URL:https://fillum.in/screening/6877
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Host: Film Heritage Foundation\n\nRegistration requirement yet to be out. As part of Werner Herzog retrospective. Followed by Q&A.\n\nMore info / Tickets: https://fillum.in/screening/6801
@@ -151,7 +79,79 @@ DURATION:PT2H
 LOCATION:PVR Plaza\, CP
 DTSTART:20270129T123000Z
 SUMMARY:Fitzcarraldo (1982)
-UID:d15c503a-1781-40d6-aef5-653a9d2ee28e@d15c.org
+UID:45f0506e-78c3-46f2-b7d7-20e3f29af73e@45f0.org
 URL:https://fillum.in/screening/6801
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: Out of Sequence\n\nIn the fifth of their immortal collaborations\, Federico Fellini and the exquisitely expressive Giulietta Masina completed the creation of one of the most indelible characters in all of cinema: Cabir.. more\n\nMore info / Tickets: https://fillum.in/p/536
+DURATION:PT2H
+LOCATION:mool\, south ex II
+DTSTART:20261227T113000Z
+SUMMARY:Nights of Cabiria (1957)
+UID:1d0ba788-75d8-46e0-a208-ab37089e4d43@1d0b.org
+URL:https://fillum.in/p/536
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: Film Heritage Foundation\n\nAs part of Werner Herzog retrospective.\n\nMore info / Tickets: https://fillum.in/screening/6803
+DURATION:PT2H
+LOCATION:India Habitat Centre
+DTSTART:20270130T103000Z
+SUMMARY:Into the Abyss (2011)
+UID:172d69ee-b386-4a21-ab01-bbe8f63e430c@172d.org
+URL:https://fillum.in/screening/6803
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: Alliance Française de Delhi\n\nFree entry.\n\nMore info / Tickets: https://fillum.in/screening/6876
+DURATION:PT2H
+LOCATION:M. L. Bhartia Auditorium\, Alliance Française
+DTSTART:20261224T130000Z
+SUMMARY:On the Edge - Health System in Crisis (2023)
+UID:fec5ed87-2090-4bc3-8167-6ba409a54f8c@fec5.org
+URL:https://fillum.in/screening/6876
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: The World Cinema Club\n\nThe post-screening discussion will be moderated by Ekta Gulyani\, founder of The World Cinema Club.\n\nThrough the central character's experiences of unemployment\, dignity\, self-worth\, we will see w.. more\n\nMore info / Tickets: https://fillum.in/p/503
+DURATION:PT2H
+LOCATION:W.I.P aDDa\, Lado Sarai
+DTSTART:20261226T103000Z
+SUMMARY:The Measure of a Man (2015)
+UID:6881e4f7-0c1f-40ec-a3b8-520efb3f8092@6881.org
+URL:https://fillum.in/p/503
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: Film Heritage Foundation\n\nAs part of Werner Herzog retrospective.\n\nMore info / Tickets: https://fillum.in/screening/6807
+DURATION:PT2H
+LOCATION:India Habitat Centre
+DTSTART:20270131T133000Z
+SUMMARY:Nosferatu the Vampyre (1979)
+UID:91cf8f4a-f8de-44cf-a6b3-9f675b28bf46@91cf.org
+URL:https://fillum.in/screening/6807
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: Meraki Productions\n\nWe Cry Together is a short film directed by Abhinav KJ and produced by Meraki Productions.\n\nPremise\nA romantic drama thriller about Ayaan who is frustrated by his constant arguments with his part.. more\n\nMore info / Tickets: https://fillum.in/p/528
+DURATION:PT2H
+LOCATION:Karkhana Collective\, Mahavir Enclave
+DTSTART:20261226T103000Z
+SUMMARY:We Cry Together (2026)
+UID:b2c8356c-7cda-4d46-8dc6-812407880c98@b2c8.org
+URL:https://fillum.in/p/528
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: Film Heritage Foundation\n\nAs part of Werner Herzog retrospective.\n\nMore info / Tickets: https://fillum.in/screening/6804
+DURATION:PT2H
+LOCATION:India Habitat Centre
+DTSTART:20270130T133000Z
+SUMMARY:Encounters at the End of the World (2008)
+UID:ab2d5cb9-1298-402c-a698-086d7fea3b6c@ab2d.org
+URL:https://fillum.in/screening/6804
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: India International Centre\n\nFree entry.\n\nMore info / Tickets: https://fillum.in/screening/6828
+DURATION:PT2H
+LOCATION:IIC Annexe - Lecture Room 1
+DTSTART:20261224T123000Z
+SUMMARY:Fantastic Voyage (1966)
+UID:d52acb66-8064-489a-93e0-e4e80e92fb40@d52a.org
+URL:https://fillum.in/screening/6828
 END:VEVENT
 END:VCALENDAR
