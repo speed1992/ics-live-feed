@@ -2,12 +2,57 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
+DESCRIPTION:Host: American Center New Delhi\n\nFree entry.\n\nMore info / Tickets: https://fillum.in/screening/6877
+DURATION:PT2H
+LOCATION:American Center\, Kasturba Gandhi Marg
+DTSTART:20270108T083000Z
+SUMMARY:Elvis (2022)
+UID:bcacde3d-a844-4b9f-a10d-e11f71beaad7@bcac.org
+URL:https://fillum.in/screening/6877
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: Film Heritage Foundation\n\nAs part of Werner Herzog retrospective.\n\nMore info / Tickets: https://fillum.in/screening/6802
+DURATION:PT2H
+LOCATION:India Habitat Centre
+DTSTART:20270130T073000Z
+SUMMARY:Aguirre\, the Wrath of God (1972)
+UID:30d383d7-c8dc-451e-a718-23fdd5490f72@30d3.org
+URL:https://fillum.in/screening/6802
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: Film Heritage Foundation\n\nAs part of Werner Herzog retrospective.\n\nMore info / Tickets: https://fillum.in/screening/6804
+DURATION:PT2H
+LOCATION:India Habitat Centre
+DTSTART:20270130T133000Z
+SUMMARY:Encounters at the End of the World (2008)
+UID:3c8e5cc5-5efa-4d74-a94e-d68a18bd85c6@3c8e.org
+URL:https://fillum.in/screening/6804
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: The Japan Foundation\n\nFree entry.\n\nMore info / Tickets: https://fillum.in/screening/6883
+DURATION:PT2H
+LOCATION:The Japan Foundation
+DTSTART:20270108T130000Z
+SUMMARY:Where I Belong
+UID:87dc461b-1c81-4f25-8733-5813184cd89c@87dc.org
+URL:https://fillum.in/screening/6883
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: Attic 77\n\nUpdate: Event postponed.\n\nA curated lens on stories that matter.\n\n· Tana Bana by Jayati Wadhawan\nThe documentary captures the lives of migrant women who have been weaving Khadi in Punjab for .. more\n\nMore info / Tickets: https://fillum.in/event/6871
+DURATION:PT2H
+LOCATION:Attic 77\, GK-2
+DTSTART:20261227T120000Z
+SUMMARY:In Focus - Documentary Screenings
+UID:aac894a6-12b3-461f-8580-aec45d4fca2c@aac8.org
+URL:https://fillum.in/event/6871
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Host: Film Heritage Foundation\n\nAs part of Werner Herzog retrospective.\n\nMore info / Tickets: https://fillum.in/screening/6806
 DURATION:PT2H
 LOCATION:India Habitat Centre
 DTSTART:20270131T103000Z
 SUMMARY:Ghost Elephants (2026)
-UID:dfc9db91-50a3-422f-99e1-1b5fe47a5fc9@dfc9.org
+UID:33d92792-a645-4c1f-93d5-241acc68cc0b@33d9.org
 URL:https://fillum.in/screening/6806
 END:VEVENT
 BEGIN:VEVENT
@@ -16,125 +61,8 @@ DURATION:PT2H
 LOCATION:mool\, south ex II
 DTSTART:20261227T070000Z
 SUMMARY:Contempt (1963)
-UID:4611f925-9ad3-407d-92df-e01b8e59f0ba@4611.org
+UID:7168dd28-788e-48b0-a727-eea946446aa5@7168.org
 URL:https://fillum.in/p/536
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: Film Heritage Foundation\n\nAs part of Werner Herzog retrospective.\n\nMore info / Tickets: https://fillum.in/screening/6802
-DURATION:PT2H
-LOCATION:India Habitat Centre
-DTSTART:20270130T073000Z
-SUMMARY:Aguirre\, the Wrath of God (1972)
-UID:7030d617-eb42-46d8-8d65-640a16d6e36e@7030.org
-URL:https://fillum.in/screening/6802
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: Out of Sequence\n\nA high-ranking policeman kills his sadomasochistic mistress and deliberately plants clues indicating his responsibility for the crime in a sardonic test to prove if he is above suspicion.\n\nThe pro.. more\n\nMore info / Tickets: https://fillum.in/p/536
-DURATION:PT2H
-LOCATION:mool\, south ex II
-DTSTART:20261227T093000Z
-SUMMARY:Investigation of a Citizen Above Suspicion (1970)
-UID:b6f005d6-5b0d-4732-9bcd-55675387b757@b6f0.org
-URL:https://fillum.in/p/536
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: The World Cinema Club\n\nThe post-screening discussion will be moderated by Ekta Gulyani\, founder of The World Cinema Club.\n\nThrough the central character's experiences of unemployment\, dignity\, self-worth\, we will see w.. more\n\nMore info / Tickets: https://fillum.in/p/503
-DURATION:PT2H
-LOCATION:W.I.P aDDa\, Lado Sarai
-DTSTART:20261226T103000Z
-SUMMARY:The Measure of a Man (2015)
-UID:f9d2fea7-5699-4f2d-9862-e1e38e243923@f9d2.org
-URL:https://fillum.in/p/503
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: Out of Sequence\n\nIn the fifth of their immortal collaborations\, Federico Fellini and the exquisitely expressive Giulietta Masina completed the creation of one of the most indelible characters in all of cinema: Cabir.. more\n\nMore info / Tickets: https://fillum.in/p/536
-DURATION:PT2H
-LOCATION:mool\, south ex II
-DTSTART:20261227T113000Z
-SUMMARY:Nights of Cabiria (1957)
-UID:915e5700-6098-42ea-878e-41940b24ba87@915e.org
-URL:https://fillum.in/p/536
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: Film Heritage Foundation\n\nAs part of Werner Herzog retrospective.\n\nMore info / Tickets: https://fillum.in/screening/6805
-DURATION:PT2H
-LOCATION:India Habitat Centre
-DTSTART:20270131T073000Z
-SUMMARY:Grizzly Man (2005)
-UID:ead0f2f7-5bb6-4c5f-a889-7d878d9fc7a9@ead0.org
-URL:https://fillum.in/screening/6805
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: Film Heritage Foundation\n\nAs part of Werner Herzog retrospective.\n\nMore info / Tickets: https://fillum.in/screening/6804
-DURATION:PT2H
-LOCATION:India Habitat Centre
-DTSTART:20270130T133000Z
-SUMMARY:Encounters at the End of the World (2008)
-UID:6b604638-d553-4345-b12d-8770b992a9e7@6b60.org
-URL:https://fillum.in/screening/6804
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: Attic 77\n\nA curated lens on stories that matter.\n\n· Tana Bana by Jayati Wadhawan\nThe documentary captures the lives of migrant women who have been weaving Khadi in Punjab for over 40 years\, using the stag.. more\n\nMore info / Tickets: https://fillum.in/p/534
-DURATION:PT2H
-LOCATION:Attic 77\, GK-2
-DTSTART:20261227T120000Z
-SUMMARY:In Focus - Documentary Screenings
-UID:a00218b9-585e-406b-86d0-517442d6294d@a002.org
-URL:https://fillum.in/p/534
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: The Japan Foundation\n\nFree entry.\n\nMore info / Tickets: https://fillum.in/screening/6883
-DURATION:PT2H
-LOCATION:The Japan Foundation
-DTSTART:20270108T130000Z
-SUMMARY:Where I Belong
-UID:5b2245ea-0767-4b1f-a7b5-a7528e716918@5b22.org
-URL:https://fillum.in/screening/6883
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: Film Heritage Foundation\n\nRegistration requirement yet to be out. As part of Werner Herzog retrospective. Followed by Q&A.\n\nMore info / Tickets: https://fillum.in/screening/6801
-DURATION:PT2H
-LOCATION:PVR Plaza\, CP
-DTSTART:20270129T123000Z
-SUMMARY:Fitzcarraldo (1982)
-UID:fd7db62b-e9d0-441a-bc79-40b78a057caa@fd7d.org
-URL:https://fillum.in/screening/6801
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: Meraki Productions\n\nWe Cry Together is a short film directed by Abhinav KJ and produced by Meraki Productions.\n\nPremise\nA romantic drama thriller about Ayaan who is frustrated by his constant arguments with his part.. more\n\nMore info / Tickets: https://fillum.in/p/528
-DURATION:PT2H
-LOCATION:Karkhana Collective\, Mahavir Enclave
-DTSTART:20261226T103000Z
-SUMMARY:We Cry Together (2026)
-UID:7e337fc8-f4df-48d6-93b1-16db8878a8e8@7e33.org
-URL:https://fillum.in/p/528
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: American Center New Delhi\n\nFree entry.\n\nMore info / Tickets: https://fillum.in/screening/6877
-DURATION:PT2H
-LOCATION:American Center\, Kasturba Gandhi Marg
-DTSTART:20270108T083000Z
-SUMMARY:Elvis (2022)
-UID:f31e5e17-2a8f-420f-96bc-f04f6920d9b9@f31e.org
-URL:https://fillum.in/screening/6877
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: Film Fools\n\nWatch Ustad Bantoo under the open sky at UpTop an independent art hub in Vasant Kunj. brought to you by Film Fools\, a community of film buffs celebrating cinema and creative storytelling.\n\nMore info / Tickets: https://fillum.in/p/537
-DURATION:PT2H
-LOCATION:UpTop\, Vasant Kunj
-DTSTART:20270103T123000Z
-SUMMARY:Ustad Bantoo (2026)
-UID:ed127a3a-8675-4208-935d-c91d05a6eaad@ed12.org
-URL:https://fillum.in/p/537
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: Film Heritage Foundation\n\nAs part of Werner Herzog retrospective.\n\nMore info / Tickets: https://fillum.in/screening/6807
-DURATION:PT2H
-LOCATION:India Habitat Centre
-DTSTART:20270131T133000Z
-SUMMARY:Nosferatu the Vampyre (1979)
-UID:51f7345d-6170-42ef-86f9-d3badf9bf28b@51f7.org
-URL:https://fillum.in/screening/6807
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Host: Arthshila Delhi\n\nFree entry.\n\nMore info / Tickets: https://fillum.in/screening/6838
@@ -142,8 +70,62 @@ DURATION:PT2H
 LOCATION:Arthshila\, Okhla Phase II
 DTSTART:20261227T103000Z
 SUMMARY:Empire of Threads (2016)
-UID:e32f8774-7f39-4cb0-bf3f-085280c20460@e32f.org
+UID:892437b2-3b39-43ff-875f-d9e3faae6159@8924.org
 URL:https://fillum.in/screening/6838
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: Film Heritage Foundation\n\nAs part of Werner Herzog retrospective.\n\nMore info / Tickets: https://fillum.in/screening/6805
+DURATION:PT2H
+LOCATION:India Habitat Centre
+DTSTART:20270131T073000Z
+SUMMARY:Grizzly Man (2005)
+UID:27cc1df7-4461-4d8f-9698-cd5c4aca2df7@27cc.org
+URL:https://fillum.in/screening/6805
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: Out of Sequence\n\nA high-ranking policeman kills his sadomasochistic mistress and deliberately plants clues indicating his responsibility for the crime in a sardonic test to prove if he is above suspicion.\n\nThe pro.. more\n\nMore info / Tickets: https://fillum.in/p/536
+DURATION:PT2H
+LOCATION:mool\, south ex II
+DTSTART:20261227T093000Z
+SUMMARY:Investigation of a Citizen Above Suspicion (1970)
+UID:e9809fa2-b62b-49f5-aae6-7c09694a49f1@e980.org
+URL:https://fillum.in/p/536
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: Out of Sequence\n\nIn the fifth of their immortal collaborations\, Federico Fellini and the exquisitely expressive Giulietta Masina completed the creation of one of the most indelible characters in all of cinema: Cabir.. more\n\nMore info / Tickets: https://fillum.in/p/536
+DURATION:PT2H
+LOCATION:mool\, south ex II
+DTSTART:20261227T113000Z
+SUMMARY:Nights of Cabiria (1957)
+UID:d4d73b4e-513f-4f80-914a-1aa4d10f8b1f@d4d7.org
+URL:https://fillum.in/p/536
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: Film Heritage Foundation\n\nAs part of Werner Herzog retrospective.\n\nMore info / Tickets: https://fillum.in/screening/6807
+DURATION:PT2H
+LOCATION:India Habitat Centre
+DTSTART:20270131T133000Z
+SUMMARY:Nosferatu the Vampyre (1979)
+UID:8fbeb10f-e289-4e39-9961-c359f65c5767@8fbe.org
+URL:https://fillum.in/screening/6807
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: Film Fools\n\nWatch Ustad Bantoo under the open sky at UpTop an independent art hub in Vasant Kunj. brought to you by Film Fools\, a community of film buffs celebrating cinema and creative storytelling.\n\nMore info / Tickets: https://fillum.in/p/537
+DURATION:PT2H
+LOCATION:UpTop\, Vasant Kunj
+DTSTART:20270103T123000Z
+SUMMARY:Ustad Bantoo (2026)
+UID:0acdab49-e96e-4ce5-8592-d9a81af69cf9@0acd.org
+URL:https://fillum.in/p/537
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: Film Heritage Foundation\n\nRegistration requirement yet to be out. As part of Werner Herzog retrospective. Followed by Q&A.\n\nMore info / Tickets: https://fillum.in/screening/6801
+DURATION:PT2H
+LOCATION:PVR Plaza\, CP
+DTSTART:20270129T123000Z
+SUMMARY:Fitzcarraldo (1982)
+UID:f55fa59c-ea06-470a-8e41-82a522589088@f55f.org
+URL:https://fillum.in/screening/6801
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Host: Film Heritage Foundation\n\nAs part of Werner Herzog retrospective.\n\nMore info / Tickets: https://fillum.in/screening/6803
@@ -151,7 +133,16 @@ DURATION:PT2H
 LOCATION:India Habitat Centre
 DTSTART:20270130T103000Z
 SUMMARY:Into the Abyss (2011)
-UID:f134e26f-9d47-4784-a7dd-d61bf46387d3@f134.org
+UID:67f387d0-3ae6-49ec-88d5-64fcfde18d7d@67f3.org
 URL:https://fillum.in/screening/6803
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: The Work in Progress Film Club\n\nHome screening set up with a projector and speaker\, followed by a discussion. Please feel free to bring your own snacks. Please do not consume or carry any alcohol.\n\nRSVPs will be confirmed by 12 .. more\n\nMore info / Tickets: https://fillum.in/screening/6887
+DURATION:PT2H
+LOCATION:IP Extension\, East Delhi
+DTSTART:20261227T103000Z
+SUMMARY:Ghich Pich (2025)
+UID:7e655fb6-16fd-4e45-9394-89e9737e1cd4@7e65.org
+URL:https://fillum.in/screening/6887
 END:VEVENT
 END:VCALENDAR
