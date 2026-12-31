@@ -7,44 +7,8 @@ DURATION:PT2H
 LOCATION:The Japan Foundation
 DTSTART:20270108T130000Z
 SUMMARY:Where I Belong
-UID:c76c1895-b9c5-4dcd-89fe-8744322978fd@c76c.org
+UID:002f07c5-ff52-4b4f-9ab6-7d21c2bdebae@002f.org
 URL:https://fillum.in/screening/6883
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: Sohbat\n\nFlowers of Acacia comes to Delhi. Inspired by true events\, Flowers of Acacia is an 87-minute drama about women who dance in wedding orchestras in Punjab\, navigating the conflict between their person.. more\n\nMore info / Tickets: https://fillum.in/p/547
-DURATION:PT2H
-LOCATION:The Trialogue Studio\, Mayur Vihar
-DTSTART:20270110T123000Z
-SUMMARY:Flowers of Acacia (2026)
-UID:41524d28-ee2a-4671-80c0-6c2ea058e0ab@4152.org
-URL:https://fillum.in/p/547
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: Film Fools\n\nWatch Ustad Bantoo under the open sky at UpTop an independent art hub in Vasant Kunj. brought to you by Film Fools\, a community of film buffs celebrating cinema and creative storytelling.\n\nMore info / Tickets: https://fillum.in/p/537
-DURATION:PT2H
-LOCATION:UpTop\, Vasant Kunj
-DTSTART:20270103T123000Z
-SUMMARY:Ustad Bantoo (2026)
-UID:0d5f6008-73ac-433b-98b9-6ca64de65ee7@0d5f.org
-URL:https://fillum.in/p/537
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: Film Heritage Foundation\n\nAs part of Werner Herzog retrospective.\n\nMore info / Tickets: https://fillum.in/screening/6802
-DURATION:PT2H
-LOCATION:India Habitat Centre
-DTSTART:20270130T073000Z
-SUMMARY:Aguirre\, the Wrath of God (1972)
-UID:9e0296dd-fe37-4f2d-867e-4d4605c8c178@9e02.org
-URL:https://fillum.in/screening/6802
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: Film Heritage Foundation\n\nAs part of Werner Herzog retrospective.\n\nMore info / Tickets: https://fillum.in/screening/6803
-DURATION:PT2H
-LOCATION:India Habitat Centre
-DTSTART:20270130T103000Z
-SUMMARY:Into the Abyss (2011)
-UID:0fef80c2-1ab0-46a1-a85c-31bee21e5930@0fef.org
-URL:https://fillum.in/screening/6803
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Host: Film Heritage Foundation\n\nAs part of Werner Herzog retrospective.\n\nMore info / Tickets: https://fillum.in/screening/6804
@@ -52,8 +16,26 @@ DURATION:PT2H
 LOCATION:India Habitat Centre
 DTSTART:20270130T133000Z
 SUMMARY:Encounters at the End of the World (2008)
-UID:4a9418a0-3f6c-415d-a58e-b062f47fcc45@4a94.org
+UID:8d52a1ac-e242-4fa7-9041-c9fdf93cb049@8d52.org
 URL:https://fillum.in/screening/6804
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: Film Fools\n\nWatch Ustad Bantoo under the open sky at UpTop an independent art hub in Vasant Kunj. brought to you by Film Fools\, a community of film buffs celebrating cinema and creative storytelling.\n\nMore info / Tickets: https://fillum.in/p/537
+DURATION:PT2H
+LOCATION:UpTop\, Vasant Kunj
+DTSTART:20270103T123000Z
+SUMMARY:Ustad Bantoo (2026)
+UID:0c22affe-7f7b-4255-9b7a-edbd964aa404@0c22.org
+URL:https://fillum.in/p/537
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: Film Heritage Foundation\n\nAs part of Werner Herzog retrospective.\n\nMore info / Tickets: https://fillum.in/screening/6803
+DURATION:PT2H
+LOCATION:India Habitat Centre
+DTSTART:20270130T103000Z
+SUMMARY:Into the Abyss (2011)
+UID:416db6a8-7aa2-4f45-b1ad-5d05438aaa4f@416d.org
+URL:https://fillum.in/screening/6803
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Host: Film Heritage Foundation\n\nAs part of Werner Herzog retrospective.\n\nMore info / Tickets: https://fillum.in/screening/6805
@@ -61,8 +43,35 @@ DURATION:PT2H
 LOCATION:India Habitat Centre
 DTSTART:20270131T073000Z
 SUMMARY:Grizzly Man (2005)
-UID:180c3023-40dc-4e9c-9000-719b0bac879a@180c.org
+UID:a4d27290-22fd-4323-9870-ae6069f618a2@a4d2.org
 URL:https://fillum.in/screening/6805
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: Film Heritage Foundation\n\nRegistration requirement yet to be out. As part of Werner Herzog retrospective. Followed by Q&A.\n\nMore info / Tickets: https://fillum.in/screening/6801
+DURATION:PT2H
+LOCATION:PVR Plaza\, CP
+DTSTART:20270129T123000Z
+SUMMARY:Fitzcarraldo (1982)
+UID:f87f5846-8889-43de-b4d8-3a44f7059042@f87f.org
+URL:https://fillum.in/screening/6801
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: American Center New Delhi\n\nFree entry.\n\nMore info / Tickets: https://fillum.in/screening/6877
+DURATION:PT2H
+LOCATION:American Center\, Kasturba Gandhi Marg
+DTSTART:20270108T083000Z
+SUMMARY:Elvis (2022)
+UID:b5a10d48-49dd-40fe-aea6-0697e831fddb@b5a1.org
+URL:https://fillum.in/screening/6877
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Host: Film Heritage Foundation\n\nAs part of Werner Herzog retrospective.\n\nMore info / Tickets: https://fillum.in/screening/6802
+DURATION:PT2H
+LOCATION:India Habitat Centre
+DTSTART:20270130T073000Z
+SUMMARY:Aguirre\, the Wrath of God (1972)
+UID:c46a4121-8c19-49b8-b0a6-d6861d4aec7a@c46a.org
+URL:https://fillum.in/screening/6802
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Host: Film Heritage Foundation\n\nAs part of Werner Herzog retrospective.\n\nMore info / Tickets: https://fillum.in/screening/6806
@@ -70,7 +79,7 @@ DURATION:PT2H
 LOCATION:India Habitat Centre
 DTSTART:20270131T103000Z
 SUMMARY:Ghost Elephants (2026)
-UID:97b6d2ee-9efd-4225-8385-3cb3248c2e1e@97b6.org
+UID:dc86122c-dc5f-4f51-91dc-5e30d8c14da8@dc86.org
 URL:https://fillum.in/screening/6806
 END:VEVENT
 BEGIN:VEVENT
@@ -79,25 +88,16 @@ DURATION:PT2H
 LOCATION:India Habitat Centre
 DTSTART:20270131T133000Z
 SUMMARY:Nosferatu the Vampyre (1979)
-UID:cbc25fb7-3b77-4eac-b16b-d5c078b70525@cbc2.org
+UID:d25193db-ad81-4481-b2ad-7672b07ffc7c@d251.org
 URL:https://fillum.in/screening/6807
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Host: American Center New Delhi\n\nFree entry.\n\nMore info / Tickets: https://fillum.in/screening/6877
+DESCRIPTION:Host: Sohbat\n\nFlowers of Acacia comes to Delhi. Inspired by true events\, Flowers of Acacia is an 87-minute drama about women who dance in wedding orchestras in Punjab\, navigating the conflict between their person.. more\n\nMore info / Tickets: https://fillum.in/p/547
 DURATION:PT2H
-LOCATION:American Center\, Kasturba Gandhi Marg
-DTSTART:20270108T083000Z
-SUMMARY:Elvis (2022)
-UID:299132a9-f8bd-444f-b986-1ff5c07c418d@2991.org
-URL:https://fillum.in/screening/6877
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Host: Film Heritage Foundation\n\nRegistration requirement yet to be out. As part of Werner Herzog retrospective. Followed by Q&A.\n\nMore info / Tickets: https://fillum.in/screening/6801
-DURATION:PT2H
-LOCATION:PVR Plaza\, CP
-DTSTART:20270129T123000Z
-SUMMARY:Fitzcarraldo (1982)
-UID:d5b0ea37-b82e-4593-9658-07d994f66ef7@d5b0.org
-URL:https://fillum.in/screening/6801
+LOCATION:The Trialogue Studio\, Mayur Vihar
+DTSTART:20270110T123000Z
+SUMMARY:Flowers of Acacia (2026)
+UID:57739c30-3536-4e2d-b75f-246e732a6abb@5773.org
+URL:https://fillum.in/p/547
 END:VEVENT
 END:VCALENDAR
